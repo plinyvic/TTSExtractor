@@ -24,8 +24,12 @@
         "OutputPath": "Output/graphics_new/terrain/u_dark2.png"
     },
     {
-        "Name": "TFTD-GRUNGE2",
+        "Name": "TFTD-GRUNGE3",
         "OutputPath": "Output/graphics_new/terrain/u_dark3.png"
+    },
+    {
+        "Name": "TFTD-GRUNGE4",
+        "OutputPath": "Output/graphics_new/terrain/u_dark4.png"
     },
     {
         "Name": "TFTD-DEBRIS",
@@ -61,7 +65,7 @@
     },
     {
         "Name": "TFTD-MU",
-        "OutputPath": "Output/graphics_new/terrain/mu.png"
+        "OutputPath": "Output/graphics_new/terrain/u_mu.png"
     },
     {
         "Name": "TFTD-ORGANIC2",

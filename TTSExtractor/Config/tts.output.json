@@ -1,0 +1,226 @@
+[
+    {
+        "Name": "tts_gui_arm_inner",
+        "OutputPath": "Output/graphics_new/gui/arm_inner.bmp"
+    },
+    {
+        "Name": "tts_gui_arm_outter",
+        "OutputPath": "Output/graphics_new/gui/arm_outter.bmp"
+    },
+    {
+        "Name": "tts_gui_arrow",
+        "OutputPath": "Output/graphics_new/gui/arrow.bmp"
+    },
+    {
+        "Name": "tts_gui_b",
+        "OutputPath": "Output/graphics_new/gui/b.bmp"
+    },
+    {
+        "Name": "tts_gui_base_brown",
+        "OutputPath": "Output/graphics_new/gui/base_brown.bmp"
+    },
+    {
+        "Name": "tts_gui_base_green",
+        "OutputPath": "Output/graphics_new/gui/base_green.bmp"
+    },
+    {
+        "Name": "tts_gui_base_red",
+        "OutputPath": "Output/graphics_new/gui/base_red.bmp"
+    },
+    {
+        "Name": "tts_gui_bl",
+        "OutputPath": "Output/graphics_new/gui/bl.bmp"
+    },
+    {
+        "Name": "tts_gui_black",
+        "OutputPath": "Output/graphics_new/gui/black.bmp"
+    },
+    {
+        "Name": "tts_gui_br",
+        "OutputPath": "Output/graphics_new/gui/br.bmp"
+    },
+    {
+        "Name": "tts_gui_br_inner",
+        "OutputPath": "Output/graphics_new/gui/br_inner.bmp"
+    },
+    {
+        "Name": "tts_gui_br_outter",
+        "OutputPath": "Output/graphics_new/gui/br_outter.bmp"
+    },
+    {
+        "Name": "tts_gui_downarrow",
+        "OutputPath": "Output/graphics_new/gui/downarrow.bmp"
+    },
+    {
+        "Name": "tts_gui_downarrowp",
+        "OutputPath": "Output/graphics_new/gui/downarrowp.bmp"
+    },
+    {
+        "Name": "tts_gui_fa_inner",
+        "OutputPath": "Output/graphics_new/gui/fa_inner.bmp"
+    },
+    {
+        "Name": "tts_gui_fa_outter",
+        "OutputPath": "Output/graphics_new/gui/fa_outter.bmp"
+    },
+    {
+        "Name": "tts_gui_gbuttonpxcom",
+        "OutputPath": "Output/graphics_new/gui/gbuttonpxcom.bmp"
+    },
+    {
+        "Name": "tts_gui_gbuttonpxcom_small",
+        "OutputPath": "Output/graphics_new/gui/gbuttonpxcom_small.bmp"
+    },
+    {
+        "Name": "tts_gui_gbuttonxcom",
+        "OutputPath": "Output/graphics_new/gui/gbuttonxcom.bmp"
+    },
+    {
+        "Name": "tts_gui_gbuttonxcom_small",
+        "OutputPath": "Output/graphics_new/gui/gbuttonxcom_small.bmp"
+    },
+    {
+        "Name": "tts_gui_gpanelxcom",
+        "OutputPath": "Output/graphics_new/gui/gpanelxcom.bmp"
+    },
+    {
+        "Name": "tts_gui_gray",
+        "OutputPath": "Output/graphics_new/gui/gray.bmp"
+    },
+    {
+        "Name": "tts_gui_green_inner",
+        "OutputPath": "Output/graphics_new/gui/green_inner.bmp"
+    },
+    {
+        "Name": "tts_gui_green_outter",
+        "OutputPath": "Output/graphics_new/gui/green_outter.bmp"
+    },
+    {
+        "Name": "tts_gui_highlight",
+        "OutputPath": "Output/graphics_new/gui/highlight.bmp"
+    },
+    {
+        "Name": "tts_gui_highlight2",
+        "OutputPath": "Output/graphics_new/gui/highlight2.bmp"
+    },
+    {
+        "Name": "tts_gui_l",
+        "OutputPath": "Output/graphics_new/gui/l.bmp"
+    },
+    {
+        "Name": "tts_gui_overview",
+        "OutputPath": "Output/graphics_new/gui/overview.bmp"
+    },
+    {
+        "Name": "tts_gui_psy_inner",
+        "OutputPath": "Output/graphics_new/gui/psy_inner.bmp"
+    },
+    {
+        "Name": "tts_gui_psy_outter",
+        "OutputPath": "Output/graphics_new/gui/psy_outter.bmp"
+    },
+    {
+        "Name": "tts_gui_purple_inner",
+        "OutputPath": "Output/graphics_new/gui/purple_inner.bmp"
+    },
+    {
+        "Name": "tts_gui_purple_outter",
+        "OutputPath": "Output/graphics_new/gui/purple_outter.bmp"
+    },
+    {
+        "Name": "tts_gui_r",
+        "OutputPath": "Output/graphics_new/gui/r.bmp"
+    },
+    {
+        "Name": "tts_gui_re_inner",
+        "OutputPath": "Output/graphics_new/gui/re_inner.bmp"
+    },
+    {
+        "Name": "tts_gui_re_outter",
+        "OutputPath": "Output/graphics_new/gui/re_outter.bmp"
+    },
+    {
+        "Name": "tts_gui_red_half_transp",
+        "OutputPath": "Output/graphics_new/gui/red_half_transp.bmp"
+    },
+    {
+        "Name": "tts_gui_red_inner",
+        "OutputPath": "Output/graphics_new/gui/red_inner.bmp"
+    },
+    {
+        "Name": "tts_gui_red_outter",
+        "OutputPath": "Output/graphics_new/gui/red_outter.bmp"
+    },
+    {
+        "Name": "tts_gui_sbuttonpufo",
+        "OutputPath": "Output/graphics_new/gui/sbuttonpufo.bmp"
+    },
+    {
+        "Name": "tts_gui_sbuttonpxcom",
+        "OutputPath": "Output/graphics_new/gui/sbuttonpxcom.bmp"
+    },
+    {
+        "Name": "tts_gui_sbuttonufo",
+        "OutputPath": "Output/graphics_new/gui/sbuttonufo.bmp"
+    },
+    {
+        "Name": "tts_gui_sbuttonxcom",
+        "OutputPath": "Output/graphics_new/gui/sbuttonxcom.bmp"
+    },
+    {
+        "Name": "tts_gui_st_outter",
+        "OutputPath": "Output/graphics_new/gui/st_outter.bmp"
+    },
+    {
+        "Name": "tts_gui_t",
+        "OutputPath": "Output/graphics_new/gui/t.bmp"
+    },
+    {
+        "Name": "tts_gui_ta_inner",
+        "OutputPath": "Output/graphics_new/gui/ta_inner.bmp"
+    },
+    {
+        "Name": "tts_gui_ta_outter",
+        "OutputPath": "Output/graphics_new/gui/ta_outter.bmp"
+    },
+    {
+        "Name": "tts_gui_tl",
+        "OutputPath": "Output/graphics_new/gui/tl.bmp"
+    },
+    {
+        "Name": "tts_gui_tr",
+        "OutputPath": "Output/graphics_new/gui/tr.bmp"
+    },
+    {
+        "Name": "tts_gui_transparent1",
+        "OutputPath": "Output/graphics_new/gui/transparent1.bmp"
+    },
+    {
+        "Name": "tts_gui_transparent2",
+        "OutputPath": "Output/graphics_new/gui/transparent2.bmp"
+    },
+    {
+        "Name": "tts_gui_uparrow",
+        "OutputPath": "Output/graphics_new/gui/uparrow.bmp"
+    },
+    {
+        "Name": "tts_gui_uparrowp",
+        "OutputPath": "Output/graphics_new/gui/uparrowp.bmp"
+    },
+    {
+        "Name": "tts_gui_yellow_inner",
+        "OutputPath": "Output/graphics_new/gui/yellow_inner.bmp"
+    },
+    {
+        "Name": "tts_gui_yellow_outter",
+        "OutputPath": "Output/graphics_new/gui/yellow_outter.bmp"
+    },
+    {
+        "Name": "tts_cursor",
+        "OutputPath": "Output/graphics_new/cursor/cursor.bmp"
+    },
+    {
+        "Name": "tts_newgui",
+        "OutputPath": "Output/graphics_new/battle/newgui.png"
+    }
+]
