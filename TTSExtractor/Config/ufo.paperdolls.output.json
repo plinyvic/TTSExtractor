@@ -1,0 +1,74 @@
+[
+    {
+        "Name": "UFO-MAN-0F0",
+        "OutputPath": "Output/graphics_new/gui/soldier_0f0.png"
+    },
+    {
+        "Name": "UFO-MAN-0F1",
+        "OutputPath": "Output/graphics_new/gui/soldier_0f1.png"
+    },
+    {
+        "Name": "UFO-MAN-0F2",
+        "OutputPath": "Output/graphics_new/gui/soldier_0f2.png"
+    },
+    {
+        "Name": "UFO-MAN-0F3",
+        "OutputPath": "Output/graphics_new/gui/soldier_0f3.png"
+    },
+    {
+        "Name": "UFO-MAN-0M0",
+        "OutputPath": "Output/graphics_new/gui/soldier_0m0.png"
+    },
+    {
+        "Name": "UFO-MAN-0M1",
+        "OutputPath": "Output/graphics_new/gui/soldier_0m1.png"
+    },
+    {
+        "Name": "UFO-MAN-0M2",
+        "OutputPath": "Output/graphics_new/gui/soldier_0m2.png"
+    },
+    {
+        "Name": "UFO-MAN-0M3",
+        "OutputPath": "Output/graphics_new/gui/soldier_0m3.png"
+    },
+    {
+        "Name": "UFO-MAN-1F0",
+        "OutputPath": "Output/graphics_new/gui/soldier_1f0.png"
+    },
+    {
+        "Name": "UFO-MAN-1F1",
+        "OutputPath": "Output/graphics_new/gui/soldier_1f1.png"
+    },
+    {
+        "Name": "UFO-MAN-1F2",
+        "OutputPath": "Output/graphics_new/gui/soldier_1f2.png"
+    },
+    {
+        "Name": "UFO-MAN-1F3",
+        "OutputPath": "Output/graphics_new/gui/soldier_1f3.png"
+    },
+    {
+        "Name": "UFO-MAN-1M0",
+        "OutputPath": "Output/graphics_new/gui/soldier_1m0.png"
+    },
+    {
+        "Name": "UFO-MAN-1M1",
+        "OutputPath": "Output/graphics_new/gui/soldier_1m1.png"
+    },
+    {
+        "Name": "UFO-MAN-1M2",
+        "OutputPath": "Output/graphics_new/gui/soldier_1m2.png"
+    },
+    {
+        "Name": "UFO-MAN-1M3",
+        "OutputPath": "Output/graphics_new/gui/soldier_1m3.png"
+    },
+    {
+        "Name": "UFO-MAN-2",
+        "OutputPath": "Output/graphics_new/gui/soldier_2.png"
+    },
+    {
+        "Name": "UFO-MAN-3",
+        "OutputPath": "Output/graphics_new/gui/soldier_3.png"
+    }
+]

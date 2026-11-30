@@ -1,0 +1,130 @@
+[
+    {
+        "Name": "TFTD-MAN-0F0",
+        "OutputPath": "Output/graphics_new/gui/Man_0f0bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-0F1",
+        "OutputPath": "Output/graphics_new/gui/Man_0f1bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-0F2",
+        "OutputPath": "Output/graphics_new/gui/Man_0f2bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-0F3",
+        "OutputPath": "Output/graphics_new/gui/Man_0f3bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-0M0",
+        "OutputPath": "Output/graphics_new/gui/Man_0m0bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-0M1",
+        "OutputPath": "Output/graphics_new/gui/Man_0m1bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-0M2",
+        "OutputPath": "Output/graphics_new/gui/Man_0m2bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-0M3",
+        "OutputPath": "Output/graphics_new/gui/Man_0m3bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-1F0",
+        "OutputPath": "Output/graphics_new/gui/Man_1f0bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-1F1",
+        "OutputPath": "Output/graphics_new/gui/Man_1f1bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-1F2",
+        "OutputPath": "Output/graphics_new/gui/Man_1f2bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-1F3",
+        "OutputPath": "Output/graphics_new/gui/Man_1f3bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-1M0",
+        "OutputPath": "Output/graphics_new/gui/Man_1m0bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-1M1",
+        "OutputPath": "Output/graphics_new/gui/Man_1m1bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-1M2",
+        "OutputPath": "Output/graphics_new/gui/Man_1m2bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-1M3",
+        "OutputPath": "Output/graphics_new/gui/Man_1m3bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-2F0",
+        "OutputPath": "Output/graphics_new/gui/Man_2f0bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-2F1",
+        "OutputPath": "Output/graphics_new/gui/Man_2f1bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-2F2",
+        "OutputPath": "Output/graphics_new/gui/Man_2f2bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-2F3",
+        "OutputPath": "Output/graphics_new/gui/Man_2f3bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-2M0",
+        "OutputPath": "Output/graphics_new/gui/Man_2m0bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-2M1",
+        "OutputPath": "Output/graphics_new/gui/Man_2m1bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-2M2",
+        "OutputPath": "Output/graphics_new/gui/Man_2m2bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-2M3",
+        "OutputPath": "Output/graphics_new/gui/Man_2m3bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-3F0",
+        "OutputPath": "Output/graphics_new/gui/Man_3f0bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-3F1",
+        "OutputPath": "Output/graphics_new/gui/Man_3f1bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-3F2",
+        "OutputPath": "Output/graphics_new/gui/Man_3f2bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-3F3",
+        "OutputPath": "Output/graphics_new/gui/Man_3f3bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-3M0",
+        "OutputPath": "Output/graphics_new/gui/Man_3m0bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-3M1",
+        "OutputPath": "Output/graphics_new/gui/Man_3m1bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-3M2",
+        "OutputPath": "Output/graphics_new/gui/Man_3m2bdy.png"
+    },
+    {
+        "Name": "TFTD-MAN-3M3",
+        "OutputPath": "Output/graphics_new/gui/Man_3m3bdy.png"
+    }
+]

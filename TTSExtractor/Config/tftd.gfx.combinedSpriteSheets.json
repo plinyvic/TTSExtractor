@@ -1,0 +1,106 @@
+[
+    {
+        "Name": "TFTD-X1-FRAME-0",
+        "ColumnCount": 1,
+        "TargetWidth": 256,
+        "TargetHeight": 128,
+        "SpriteSheets": [
+            {
+                "Name": "TFTD-X1",
+                "StartIndex": 0,
+                "Length": 1
+            }
+        ]
+    },
+    {
+        "Name": "TFTD-X1-FRAME-1",
+        "ColumnCount": 1,
+        "TargetWidth": 256,
+        "TargetHeight": 128,
+        "SpriteSheets": [
+            {
+                "Name": "TFTD-X1",
+                "StartIndex": 1,
+                "Length": 1
+            }
+        ]
+    },
+    {
+        "Name": "TFTD-X1-FRAME-2",
+        "ColumnCount": 1,
+        "TargetWidth": 256,
+        "TargetHeight": 128,
+        "SpriteSheets": [
+            {
+                "Name": "TFTD-X1",
+                "StartIndex": 2,
+                "Length": 1
+            }
+        ]
+    },
+    {
+        "Name": "TFTD-X1-FRAME-3",
+        "ColumnCount": 1,
+        "TargetWidth": 256,
+        "TargetHeight": 128,
+        "SpriteSheets": [
+            {
+                "Name": "TFTD-X1",
+                "StartIndex": 3,
+                "Length": 1
+            }
+        ]
+    },
+    {
+        "Name": "TFTD-X1-FRAME-4",
+        "ColumnCount": 1,
+        "TargetWidth": 256,
+        "TargetHeight": 128,
+        "SpriteSheets": [
+            {
+                "Name": "TFTD-X1",
+                "StartIndex": 4,
+                "Length": 1
+            }
+        ]
+    },
+    {
+        "Name": "TFTD-X1-FRAME-5",
+        "ColumnCount": 1,
+        "TargetWidth": 256,
+        "TargetHeight": 128,
+        "SpriteSheets": [
+            {
+                "Name": "TFTD-X1",
+                "StartIndex": 5,
+                "Length": 1
+            }
+        ]
+    },
+    {
+        "Name": "TFTD-X1-FRAME-6",
+        "ColumnCount": 1,
+        "TargetWidth": 256,
+        "TargetHeight": 128,
+        "SpriteSheets": [
+            {
+                "Name": "TFTD-X1",
+                "StartIndex": 6,
+                "Length": 1
+            }
+        ]
+    },
+    {
+        "Name": "TFTD-X1-FRAME-7",
+        "ColumnCount": 1,
+        "TargetWidth": 256,
+        "TargetHeight": 128,
+        "SpriteSheets": [
+            {
+                "Name": "TFTD-X1",
+                "StartIndex": 7,
+                "Length": 1
+            }
+        ]
+    }
+]

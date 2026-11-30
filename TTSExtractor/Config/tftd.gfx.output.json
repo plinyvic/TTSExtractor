@@ -1,0 +1,38 @@
+[
+    {
+        "Name": "TFTD-X1-FRAME-0",
+        "OutputPath": "Output/graphics_new/gfx/u_x10.png"
+    },
+    {
+        "Name": "TFTD-X1-FRAME-1",
+        "OutputPath": "Output/graphics_new/gfx/u_X11.png"
+    },
+    {
+        "Name": "TFTD-X1-FRAME-2",
+        "OutputPath": "Output/graphics_new/gfx/u_X12.png"
+    },
+    {
+        "Name": "TFTD-X1-FRAME-3",
+        "OutputPath": "Output/graphics_new/gfx/u_X13.png"
+    },
+    {
+        "Name": "TFTD-X1-FRAME-4",
+        "OutputPath": "Output/graphics_new/gfx/u_X14.png"
+    },
+    {
+        "Name": "TFTD-X1-FRAME-5",
+        "OutputPath": "Output/graphics_new/gfx/u_X15.png"
+    },
+    {
+        "Name": "TFTD-X1-FRAME-6",
+        "OutputPath": "Output/graphics_new/gfx/u_X16.png"
+    },
+    {
+        "Name": "TFTD-X1-FRAME-7",
+        "OutputPath": "Output/graphics_new/gfx/u_X17.png"
+    },
+    {
+        "Name": "TFTD-SMOKE",
+        "OutputPath": "Output/graphics_new/gfx/smoke_u.png"
+    }
+]

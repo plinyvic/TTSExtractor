@@ -1,0 +1,182 @@
+[
+    {
+        "SourceFile": "Assets/xcom1/GEOGRAPH/BACK01.SCR",
+        "Name": "UFO-BACK01",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "UFO-GEOSCAPE",
+        "Opaque": true,
+        "OverlayPaletteName": "UFO-BACKPALS",
+        "OverlayStart": 224,
+        "OverlayOffset": 0,
+        "OverlayLength": 16
+    },
+    {
+        "SourceFile": "Assets/xcom1/GEOGRAPH/BACK02.SCR",
+        "Name": "UFO-BACK02",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "UFO-GEOSCAPE",
+        "Opaque": true,
+        "OverlayPaletteName": "UFO-BACKPALS",
+        "OverlayStart": 224,
+        "OverlayOffset": 0,
+        "OverlayLength": 16
+    },
+    {
+        "SourceFile": "Assets/xcom1/GEOGRAPH/BACK03.SCR",
+        "Name": "UFO-BACK03",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "UFO-GEOSCAPE",
+        "Opaque": true,
+        "OverlayPaletteName": "UFO-BACKPALS",
+        "OverlayStart": 224,
+        "OverlayOffset": 0,
+        "OverlayLength": 16
+    },
+    {
+        "SourceFile": "Assets/xcom1/GEOGRAPH/BACK04.SCR",
+        "Name": "UFO-BACK04",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "UFO-GEOSCAPE",
+        "Opaque": true,
+        "OverlayPaletteName": "UFO-BACKPALS",
+        "OverlayStart": 224,
+        "OverlayOffset": 0,
+        "OverlayLength": 16
+    },
+    {
+        "SourceFile": "Assets/xcom1/GEOGRAPH/BACK05.SCR",
+        "Name": "UFO-BACK05",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "UFO-GEOSCAPE",
+        "Opaque": true,
+        "OverlayPaletteName": "UFO-BACKPALS",
+        "OverlayStart": 224,
+        "OverlayOffset": 0,
+        "OverlayLength": 16
+    },
+    {
+        "SourceFile": "Assets/xcom1/GEOGRAPH/BACK06.SCR",
+        "Name": "UFO-BACK06",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "UFO-GEOSCAPE",
+        "Opaque": true
+    },
+    {
+        "SourceFile": "Assets/xcom1/GEOGRAPH/BACK07.SCR",
+        "Name": "UFO-BACK07",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "UFO-GEOSCAPE",
+        "Opaque": true
+    },
+    {
+        "SourceFile": "Assets/xcom1/GEOGRAPH/BACK08.SCR",
+        "Name": "UFO-BACK08",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "UFO-GEOSCAPE",
+        "Opaque": true
+    },
+    {
+        "SourceFile": "Assets/xcom1/GEOGRAPH/BACK09.SCR",
+        "Name": "UFO-BACK09",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "UFO-GEOSCAPE",
+        "Opaque": true
+    },
+    {
+        "SourceFile": "Assets/xcom1/GEOGRAPH/BACK10.SCR",
+        "Name": "UFO-BACK10",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "UFO-GEOSCAPE",
+        "Opaque": true
+    },
+    {
+        "SourceFile": "Assets/xcom1/GEOGRAPH/BACK11.SCR",
+        "Name": "UFO-BACK11",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "UFO-GEOSCAPE",
+        "Opaque": true
+    },
+    {
+        "SourceFile": "Assets/xcom1/GEOGRAPH/BACK12.SCR",
+        "Name": "UFO-BACK12",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "UFO-GEOSCAPE",
+        "Opaque": true,
+        "OverlayPaletteName": "UFO-BACKPALS",
+        "OverlayStart": 224,
+        "OverlayOffset": 0,
+        "OverlayLength": 16
+    },
+    {
+        "SourceFile": "Assets/xcom1/GEOGRAPH/BACK13.SCR",
+        "Name": "UFO-BACK13",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "UFO-GEOSCAPE",
+        "Opaque": true,
+        "OverlayPaletteName": "UFO-BACKPALS",
+        "OverlayStart": 224,
+        "OverlayOffset": 0,
+        "OverlayLength": 16
+    },
+    {
+        "SourceFile": "Assets/xcom1/GEOGRAPH/BACK14.SCR",
+        "Name": "UFO-BACK14",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "UFO-GEOSCAPE",
+        "Opaque": true,
+        "OverlayPaletteName": "UFO-BACKPALS",
+        "OverlayStart": 224,
+        "OverlayOffset": 0,
+        "OverlayLength": 16
+    },
+    {
+        "SourceFile": "Assets/xcom1/GEOGRAPH/BACK15.SCR",
+        "Name": "UFO-BACK15",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "UFO-GEOSCAPE",
+        "Opaque": true,
+        "OverlayPaletteName": "UFO-BACKPALS",
+        "OverlayStart": 224,
+        "OverlayOffset": 0,
+        "OverlayLength": 16
+    },
+    {
+        "SourceFile": "Assets/xcom1/GEOGRAPH/BACK16.SCR",
+        "Name": "UFO-BACK16",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "UFO-GEOSCAPE",
+        "Opaque": true,
+        "OverlayPaletteName": "UFO-BACKPALS",
+        "OverlayStart": 224,
+        "OverlayOffset": 0,
+        "OverlayLength": 16
+    },
+    {
+        "SourceFile": "Assets/xcom1/GEOGRAPH/BACK17.SCR",
+        "Name": "UFO-BACK17",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "UFO-GEOSCAPE",
+        "Opaque": true,
+        "OverlayPaletteName": "UFO-BACKPALS",
+        "OverlayStart": 224,
+        "OverlayOffset": 0,
+        "OverlayLength": 16
+    }
+]

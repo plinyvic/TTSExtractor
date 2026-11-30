@@ -1,0 +1,158 @@
+[
+    {
+        "SourceFile": "Assets/xcom2/GEOGRAPH/BACK01.SCR",
+        "Name": "TFTD-BACK01",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "TFTD-GEOSCAPE",
+        "Opaque": true,
+        "OverlayPaletteName": "TFTD-BACKPALS",
+        "OverlayStart": 224,
+        "OverlayOffset": 0,
+        "OverlayLength": 16
+    },
+    {
+        "SourceFile": "Assets/xcom2/GEOGRAPH/BACK02.SCR",
+        "Name": "TFTD-BACK02",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "TFTD-GEOSCAPE",
+        "Opaque": true,
+        "OverlayPaletteName": "TFTD-BACKPALS",
+        "OverlayStart": 224,
+        "OverlayOffset": 0,
+        "OverlayLength": 16
+    },
+    {
+        "SourceFile": "Assets/xcom2/GEOGRAPH/BACK03.SCR",
+        "Name": "TFTD-BACK03",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "TFTD-GEOSCAPE",
+        "Opaque": true,
+        "OverlayPaletteName": "TFTD-BACKPALS",
+        "OverlayStart": 224,
+        "OverlayOffset": 0,
+        "OverlayLength": 16
+    },
+    {
+        "SourceFile": "Assets/xcom2/GEOGRAPH/BACK04.SCR",
+        "Name": "TFTD-BACK04",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "TFTD-GEOSCAPE",
+        "Opaque": true,
+        "OverlayPaletteName": "TFTD-BACKPALS",
+        "OverlayStart": 224,
+        "OverlayOffset": 0,
+        "OverlayLength": 16
+    },
+    {
+        "SourceFile": "Assets/xcom2/GEOGRAPH/BACK05.SCR",
+        "Name": "TFTD-BACK05",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "TFTD-GEOSCAPE",
+        "Opaque": true,
+        "OverlayPaletteName": "TFTD-BACKPALS",
+        "OverlayStart": 224,
+        "OverlayOffset": 0,
+        "OverlayLength": 16
+    },
+    {
+        "SourceFile": "Assets/xcom2/GEOGRAPH/BACK06.SCR",
+        "Name": "TFTD-BACK06",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "TFTD-GEOSCAPE",
+        "Opaque": true
+    },
+    {
+        "SourceFile": "Assets/xcom2/GEOGRAPH/BACK07.SCR",
+        "Name": "TFTD-BACK07",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "TFTD-GEOSCAPE",
+        "Opaque": true
+    },
+    {
+        "SourceFile": "Assets/xcom2/GEOGRAPH/BACK08.SCR",
+        "Name": "TFTD-BACK08",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "TFTD-GEOSCAPE",
+        "Opaque": true
+    },
+    {
+        "SourceFile": "Assets/xcom2/GEOGRAPH/BACK12.SCR",
+        "Name": "TFTD-BACK12",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "TFTD-GEOSCAPE",
+        "Opaque": true,
+        "OverlayPaletteName": "TFTD-BACKPALS",
+        "OverlayStart": 224,
+        "OverlayOffset": 0,
+        "OverlayLength": 16
+    },
+    {
+        "SourceFile": "Assets/xcom2/GEOGRAPH/BACK13.SCR",
+        "Name": "TFTD-BACK13",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "TFTD-GEOSCAPE",
+        "Opaque": true,
+        "OverlayPaletteName": "TFTD-BACKPALS",
+        "OverlayStart": 224,
+        "OverlayOffset": 0,
+        "OverlayLength": 16
+    },
+    {
+        "SourceFile": "Assets/xcom2/GEOGRAPH/BACK14.SCR",
+        "Name": "TFTD-BACK14",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "TFTD-GEOSCAPE",
+        "Opaque": true,
+        "OverlayPaletteName": "TFTD-BACKPALS",
+        "OverlayStart": 224,
+        "OverlayOffset": 0,
+        "OverlayLength": 16
+    },
+    {
+        "SourceFile": "Assets/xcom2/GEOGRAPH/BACK15.SCR",
+        "Name": "TFTD-BACK15",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "TFTD-GEOSCAPE",
+        "Opaque": true,
+        "OverlayPaletteName": "TFTD-BACKPALS",
+        "OverlayStart": 224,
+        "OverlayOffset": 0,
+        "OverlayLength": 16
+    },
+    {
+        "SourceFile": "Assets/xcom2/GEOGRAPH/BACK16.SCR",
+        "Name": "TFTD-BACK16",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "TFTD-GEOSCAPE",
+        "Opaque": true,
+        "OverlayPaletteName": "TFTD-BACKPALS",
+        "OverlayStart": 224,
+        "OverlayOffset": 0,
+        "OverlayLength": 16
+    },
+    {
+        "SourceFile": "Assets/xcom2/GEOGRAPH/BACK17.SCR",
+        "Name": "TFTD-BACK17",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "TFTD-GEOSCAPE",
+        "Opaque": true,
+        "OverlayPaletteName": "TFTD-BACKPALS",
+        "OverlayStart": 224,
+        "OverlayOffset": 0,
+        "OverlayLength": 16
+    }
+]

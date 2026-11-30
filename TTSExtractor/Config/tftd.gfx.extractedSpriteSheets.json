@@ -1,0 +1,24 @@
+[
+    {
+        "SourceFile": "Assets/xcom2/UFOGRAPH/X1.PCK",
+        "Name": "TFTD-X1",
+        "TabName": "TFTD-X1-TAB",
+        "PaletteName": "TFTD-BATTLESCAPE",
+        "Width": 128,
+        "Height": 64,
+        "ColumnCount": 8,
+        "TargetWidth": 256,
+        "TargetHeight": 128
+    },
+    {
+        "SourceFile": "Assets/xcom2/UFOGRAPH/SMOKE.PCK",
+        "Name": "TFTD-SMOKE",
+        "TabName": "TFTD-SMOKE-TAB",
+        "PaletteName": "TFTD-BATTLESCAPE",
+        "Width": 32,
+        "Height": 40,
+        "ColumnCount": 16,
+        "TargetWidth": 64,
+        "TargetHeight": 80
+    }
+]

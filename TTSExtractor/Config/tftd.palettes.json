@@ -1,6 +1,15 @@
 [
     {
+        "SourceFile": "Palettes/TFTD-JASC/BACKPALS.DAT.pal",
+        "Name": "TFTD-BACKPALS",
+        "Opaque": true
+    },
+    {
         "SourceFile": "Palettes/TFTD-JASC/PAL_BATTLESCAPE.pal",
         "Name": "TFTD-BATTLESCAPE"
+    },
+    {
+        "SourceFile": "Palettes/TFTD-JASC/PAL_GEOSCAPE.pal",
+        "Name": "TFTD-GEOSCAPE"
     }
 ]

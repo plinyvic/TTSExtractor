@@ -34,5 +34,9 @@
     {
         "Name": "bigob_claw_attack",
         "OutputPath": "Output/graphics_new/battle/claws.png"
+    },
+    {
+        "Name": "paperdoll_synthsuit",
+        "OutputPath": "Output/graphics_new/gui/soldier_5.png"
     }
 ]

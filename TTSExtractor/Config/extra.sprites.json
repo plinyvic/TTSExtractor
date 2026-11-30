@@ -52,5 +52,15 @@
         "SourceFile": "Assets/Custom/SynthSuit/bigob_Synthsuit.png",
         "TargetWidth": 64,
         "TargetHeight": 96
+    },
+    {
+        "Name": "paperdoll_synthsuit",
+        "SourceFile": "Assets/Custom/SynthSuit/Inventory/Synthsuit_M.png",
+        "CropX": 16,
+        "CropY": 31,
+        "CropWidth": 128,
+        "CropHeight": 128,
+        "TargetWidth": 256,
+        "TargetHeight": 256
     }
 ]

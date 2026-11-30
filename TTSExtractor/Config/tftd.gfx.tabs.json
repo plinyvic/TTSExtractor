@@ -1,0 +1,12 @@
+[
+    {
+        "SourceFile": "Assets/xcom2/UFOGRAPH/X1.TAB",
+        "Name": "TFTD-X1-TAB",
+        "OffsetSize": 2
+    },
+    {
+        "SourceFile": "Assets/xcom2/UFOGRAPH/SMOKE.TAB",
+        "Name": "TFTD-SMOKE-TAB",
+        "OffsetSize": 4
+    }
+]

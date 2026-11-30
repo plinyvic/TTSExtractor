@@ -222,5 +222,133 @@
     {
         "Name": "tts_newgui",
         "SourceFile": "Assets/tts/battle/newgui.png"
+    },
+    {
+        "Name": "tts_gui_back01_24",
+        "SourceFile": "Assets/tts/gui/back01_24.bmp"
+    },
+    {
+        "Name": "tts_gui_back02_24",
+        "SourceFile": "Assets/tts/gui/back02_24.bmp"
+    },
+    {
+        "Name": "tts_gui_back03_24",
+        "SourceFile": "Assets/tts/gui/back03_24.bmp"
+    },
+    {
+        "Name": "tts_gui_back04_24",
+        "SourceFile": "Assets/tts/gui/back04_24.bmp"
+    },
+    {
+        "Name": "tts_gui_back05_24",
+        "SourceFile": "Assets/tts/gui/back05_24.bmp"
+    },
+    {
+        "Name": "tts_gui_back06_24",
+        "SourceFile": "Assets/tts/gui/back06_24.bmp"
+    },
+    {
+        "Name": "tts_gui_back07_24",
+        "SourceFile": "Assets/tts/gui/back07_24.bmp"
+    },
+    {
+        "Name": "tts_gui_back08_24",
+        "SourceFile": "Assets/tts/gui/back08_24.bmp"
+    },
+    {
+        "Name": "tts_gui_back09_24",
+        "SourceFile": "Assets/tts/gui/back09_24.bmp"
+    },
+    {
+        "Name": "tts_gui_back10b",
+        "SourceFile": "Assets/tts/gui/back10b.bmp"
+    },
+    {
+        "Name": "tts_placeholder_back10_24",
+        "SourceFile": "Assets/tts/placeholders/back10_24.png"
+    },
+    {
+        "Name": "tts_placeholder_back11",
+        "SourceFile": "Assets/tts/placeholders/back11.png"
+    },
+    {
+        "Name": "tts_placeholder_back12",
+        "SourceFile": "Assets/tts/placeholders/back12.png"
+    },
+    {
+        "Name": "tts_placeholder_back_ufo01_24",
+        "SourceFile": "Assets/tts/placeholders/back_ufo01_24.png"
+    },
+    {
+        "Name": "tts_placeholder_back_ufo04",
+        "SourceFile": "Assets/tts/placeholders/back_ufo04.png"
+    },
+    {
+        "Name": "tts_placeholder_back_ufo05",
+        "SourceFile": "Assets/tts/placeholders/back_ufo05.png"
+    },
+    {
+        "Name": "tts_placeholder_back_ufo06",
+        "SourceFile": "Assets/tts/placeholders/back_ufo06.png"
+    },
+    {
+        "Name": "tts_gfx_HIT0",
+        "SourceFile": "Assets/tts/gfx/HIT0.bmp"
+    },
+    {
+        "Name": "tts_gfx_HIT1",
+        "SourceFile": "Assets/tts/gfx/HIT1.bmp"
+    },
+    {
+        "Name": "tts_gfx_HIT2",
+        "SourceFile": "Assets/tts/gfx/HIT2.bmp"
+    },
+    {
+        "Name": "tts_gfx_HIT3",
+        "SourceFile": "Assets/tts/gfx/HIT3.bmp"
+    },
+    {
+        "Name": "tts_gfx_SMOKE",
+        "SourceFile": "Assets/tts/gfx/SMOKE.bmp"
+    },
+    {
+        "Name": "tts_gfx_X10",
+        "SourceFile": "Assets/tts/gfx/X10.bmp"
+    },
+    {
+        "Name": "tts_gfx_X11",
+        "SourceFile": "Assets/tts/gfx/X11.bmp"
+    },
+    {
+        "Name": "tts_gfx_X12",
+        "SourceFile": "Assets/tts/gfx/X12.bmp"
+    },
+    {
+        "Name": "tts_gfx_X13",
+        "SourceFile": "Assets/tts/gfx/X13.bmp"
+    },
+    {
+        "Name": "tts_gfx_X14",
+        "SourceFile": "Assets/tts/gfx/X14.bmp"
+    },
+    {
+        "Name": "tts_gfx_X15",
+        "SourceFile": "Assets/tts/gfx/X15.bmp"
+    },
+    {
+        "Name": "tts_gfx_X16",
+        "SourceFile": "Assets/tts/gfx/X16.bmp"
+    },
+    {
+        "Name": "tts_gfx_X17",
+        "SourceFile": "Assets/tts/gfx/X17.bmp"
+    },
+    {
+        "Name": "tts_gfx_fire1",
+        "SourceFile": "Assets/tts/gfx/fire1.bmp"
+    },
+    {
+        "Name": "tts_gfx_fire2",
+        "SourceFile": "Assets/tts/gfx/fire2.bmp"
     }
 ]

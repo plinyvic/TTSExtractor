@@ -1,10 +1,15 @@
 [
     {
         "SourceFile": "Palettes/UFO-JASC/BACKPALS.DAT.pal",
-        "Name": "UFO-BACKPALS"
+        "Name": "UFO-BACKPALS",
+        "Opaque": true
     },
     {
         "SourceFile": "Palettes/UFO-JASC/PAL_BATTLESCAPE.pal",
         "Name": "UFO-BATTLESCAPE"
+    },
+    {
+        "SourceFile": "Palettes/UFO-JASC/PAL_GEOSCAPE.pal",
+        "Name": "UFO-GEOSCAPE"
     }
 ]
