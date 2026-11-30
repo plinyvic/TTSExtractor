@@ -156,7 +156,7 @@ namespace TTSExtractor.Sprites
         {
             int sheetWidth = ColumnCount * Width;
             //int sheetHeight = (SpriteList.Count / ColumnCount + 1) * Height;
-            int sheetHeight = ColumnCount == 1 ? Height : (SpriteList.Count / ColumnCount + 1) * Height;
+            int sheetHeight = ColumnCount == 1 ? Height : ((SpriteList.Count + ColumnCount - 1) / ColumnCount) * Height;
 
             // find sheet height
             int tempI = 1;
