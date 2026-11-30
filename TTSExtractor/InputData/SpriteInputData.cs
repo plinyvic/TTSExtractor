@@ -13,6 +13,12 @@ namespace TTSExtractor.InputData
         public string SourceFile { get; set; }
         public string Name { get; set; }
 
+        // optional region to cut out of the loaded image, applied before any upscale. set all four or none.
+        public int? CropX { get; set; }
+        public int? CropY { get; set; }
+        public int? CropWidth { get; set; }
+        public int? CropHeight { get; set; }
+
         [JsonProperty(Required = Required.DisallowNull)]
         public int? TargetWidth { get; set; }
 

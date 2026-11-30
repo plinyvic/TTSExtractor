@@ -21,24 +21,32 @@ namespace TTSExtractor.Palletes
         {
             SourceFile = inputData.SourceFile;
             Name = inputData.Name;
-            LoadPalette();
+            LoadPalette(inputData.Opaque);
         }
 
-        private void LoadPalette()
+        private void LoadPalette(bool opaque)
         {
             using(StreamReader reader = new StreamReader(SourceFile))
             {
                 _ = reader.ReadLine();
                 _ = reader.ReadLine();
                 _ = reader.ReadLine();
-                _ = reader.ReadLine();
                 string currentLine = default;
                 int paletteIndex = 1;
                 byte r, g, b;
-                Palette[0].R = 0x00;
-                Palette[0].G = 0x00;
-                Palette[0].B = 0x00;
-                Palette[0].A = 0x00;
+                if (opaque)
+                {
+                    // keep the real entry 0 and read from it.
+                    paletteIndex = 0;
+                }
+                else
+                {
+                    _ = reader.ReadLine();
+                    Palette[0].R = 0x00;
+                    Palette[0].G = 0x00;
+                    Palette[0].B = 0x00;
+                    Palette[0].A = 0x00;
+                }
                 while (!String.IsNullOrWhiteSpace((currentLine = reader.ReadLine())))
                 {
                     string[] rgb = currentLine.Split(' ');

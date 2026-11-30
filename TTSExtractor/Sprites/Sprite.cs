@@ -28,7 +28,9 @@ namespace TTSExtractor.Sprites
             SourceFile = input.SourceFile;
             Name = input.Name;
 
-            LoadSpriteFromFile(input, manager.GetResource<JascPalette>(input.PaletteName));
+            JascPalette overlayPalette = input.OverlayPaletteName != null ? manager.GetResource<JascPalette>(input.OverlayPaletteName) : null;
+            LoadSpriteFromFile(input, manager.GetResource<JascPalette>(input.PaletteName), overlayPalette);
+            Crop(input);
 
             if (input.TargetWidth != null && input.TargetHeight != null)
             {
@@ -45,6 +47,7 @@ namespace TTSExtractor.Sprites
             SourceFile = input.SourceFile;
             Name = input.Name;
             LoadSpriteFromFile();
+            Crop(input);
 
             if(input.TargetWidth != null && input.TargetHeight != null) 
             {
@@ -57,6 +60,15 @@ namespace TTSExtractor.Sprites
         }
 
         public Sprite() { }
+
+        private void Crop(SpriteInputData input)
+        {
+            if (input.CropX != null && input.CropY != null && input.CropWidth != null && input.CropHeight != null)
+            {
+                var region = new Rectangle(input.CropX.Value, input.CropY.Value, input.CropWidth.Value, input.CropHeight.Value);
+                ContainedSprite.Mutate(x => x.Crop(region));
+            }
+        }
 
         public virtual void Upscale(int targetWidth, int targetHeight, IResampler resampler = null)
         {
@@ -81,9 +93,9 @@ namespace TTSExtractor.Sprites
         /// Load extracted sprite from file.
         /// </summary>
         /// <param name="palette"></param>
-        protected void LoadSpriteFromFile(ExtractedSpriteInputData inputData, JascPalette palette)
+        protected void LoadSpriteFromFile(ExtractedSpriteInputData inputData, JascPalette palette, JascPalette overlayPalette = null)
         {
-            ContainedSprite = ExtractorManager.ExtractImage(inputData, palette);
+            ContainedSprite = ExtractorManager.ExtractImage(inputData, palette, overlayPalette);
         }
 
         public virtual void SaveResource(string path)

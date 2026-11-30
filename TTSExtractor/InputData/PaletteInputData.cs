@@ -12,6 +12,11 @@ namespace TTSExtractor.InputData
         public string SourceFile { get; }
         public string Name { get; }
 
+        /// <summary>
+        /// Load every entry as an opaque color, including entry 0, instead of treating entry 0 as transparent.
+        /// </summary>
+        public bool Opaque { get; set; }
+
         [JsonConstructor]
         public PaletteInputData(string sourceFile, string name)
         {
