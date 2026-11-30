@@ -108,6 +108,19 @@ namespace TTSExtractor.Sprites
 
             ContainedSprite.Configuration.SetGraphicsOptions(options);
 
+            // match the encoder to the requested extension so a .bmp output is a real bmp.
+            if (Path.GetExtension(path).Equals(".bmp", StringComparison.OrdinalIgnoreCase))
+            {
+                var bmpEncoder = new BmpEncoder
+                {
+                    BitsPerPixel = BmpBitsPerPixel.Pixel32,
+                    SupportTransparency = true
+                };
+
+                ContainedSprite.SaveAsBmp(path, bmpEncoder);
+                return;
+            }
+
             var encoder = new PngEncoder
             {
                 CompressionLevel = PngCompressionLevel.NoCompression,
