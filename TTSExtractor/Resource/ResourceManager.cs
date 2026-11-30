@@ -84,6 +84,12 @@ namespace TTSExtractor.Resource
         {
             foreach(var output in OutputPairs)
             {
+                string directory = Path.GetDirectoryName(output.OutputPath);
+                if (!string.IsNullOrEmpty(directory))
+                {
+                    Directory.CreateDirectory(directory);
+                }
+
                 output.OutputResource.SaveResource(output.OutputPath);
             }
         }
