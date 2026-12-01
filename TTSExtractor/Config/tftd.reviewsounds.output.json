@@ -1,0 +1,494 @@
+[
+    {
+        "Name": "TFTD-SAMPLE-0",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_000.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-1",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_001.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-2",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_002.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-3",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_003.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-4",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_004.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-5",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_005.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-6",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_006.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-7",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_007.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-8",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_008.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-9",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_009.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-10",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_010.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-11",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_011.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-12",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_012.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-13",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_013.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-14",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_014.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-15",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_015.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-16",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_016.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-17",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_017.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-18",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_018.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-19",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_019.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-20",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_020.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-21",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_021.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-22",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_022.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-23",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_023.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-24",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_024.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-25",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_025.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-26",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_026.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-27",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_027.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-28",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_028.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-29",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_029.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-30",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_030.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-31",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_031.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-32",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_032.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-33",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_033.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-34",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_034.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-35",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_035.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-36",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_036.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-37",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_037.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-38",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_038.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-39",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_039.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-40",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_040.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-41",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_041.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-42",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_042.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-43",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_043.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-44",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_044.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-45",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_045.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-46",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_046.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-47",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_047.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-48",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_048.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-49",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_049.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-50",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_050.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-51",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_051.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-52",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_052.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-53",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_053.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-54",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_054.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-55",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_055.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-56",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_056.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-57",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_057.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-58",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_058.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-59",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_059.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-60",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_060.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-61",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_061.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-62",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_062.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-63",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_063.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-64",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_064.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-65",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_065.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-66",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_066.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-67",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_067.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-68",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_068.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-69",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_069.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-70",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_070.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-71",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_071.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-72",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_072.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-73",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_073.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-74",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_074.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-75",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_075.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-76",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_076.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-77",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_077.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-78",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_078.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-79",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_079.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-80",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_080.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-81",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_081.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-82",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_082.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-83",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_083.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-84",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_084.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-85",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_085.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-86",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_086.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-87",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_087.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-88",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_088.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-89",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_089.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-90",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_090.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-91",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_091.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-92",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_092.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-93",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_093.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-94",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_094.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-95",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_095.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-96",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_096.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-97",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_097.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-98",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_098.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-99",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_099.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-100",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_100.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-101",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_101.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-102",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_102.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-103",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_103.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-104",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_104.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-105",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_105.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-106",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_106.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-107",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_107.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-108",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_108.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-109",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_109.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-110",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_110.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-111",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_111.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-112",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_112.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-113",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_113.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-114",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_114.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-115",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_115.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-116",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_116.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-117",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_117.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-118",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_118.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-119",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_119.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-120",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_120.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-121",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_121.wav"
+    },
+    {
+        "Name": "TFTD-SAMPLE-122",
+        "OutputPath": "Output/_review/sounds/tftd/SAMPLE_122.wav"
+    }
+]

@@ -1,0 +1,402 @@
+[
+    {
+        "Name": "UFO-SAMPLE-0",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE_000.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE-1",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE_001.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE-2",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE_002.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE-3",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE_003.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE-4",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE_004.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE-5",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE_005.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE-6",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE_006.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE-7",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE_007.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE-8",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE_008.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE-9",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE_009.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE-10",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE_010.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE-11",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE_011.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE-12",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE_012.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE-13",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE_013.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-0",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_000.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-2",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_002.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-3",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_003.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-4",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_004.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-5",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_005.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-6",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_006.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-7",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_007.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-8",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_008.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-9",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_009.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-10",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_010.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-11",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_011.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-12",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_012.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-13",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_013.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-14",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_014.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-15",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_015.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-16",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_016.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-17",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_017.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-18",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_018.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-19",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_019.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-20",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_020.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-21",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_021.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-22",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_022.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-23",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_023.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-24",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_024.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-25",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_025.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-26",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_026.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-27",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_027.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-28",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_028.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-29",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_029.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-30",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_030.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-31",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_031.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-32",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_032.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-33",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_033.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-34",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_034.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-35",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_035.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-36",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_036.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-37",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_037.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-38",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_038.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-39",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_039.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-40",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_040.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-41",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_041.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-42",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_042.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-43",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_043.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-44",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_044.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-45",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_045.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-46",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_046.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-47",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_047.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-48",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_048.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-49",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_049.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-50",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_050.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-51",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_051.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-52",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_052.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-53",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_053.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE2-54",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE2_054.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-0",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_000.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-1",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_001.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-2",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_002.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-3",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_003.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-4",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_004.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-5",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_005.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-6",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_006.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-7",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_007.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-8",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_008.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-9",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_009.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-10",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_010.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-11",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_011.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-12",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_012.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-13",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_013.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-14",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_014.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-15",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_015.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-16",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_016.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-17",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_017.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-18",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_018.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-19",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_019.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-20",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_020.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-21",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_021.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-22",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_022.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-23",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_023.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-24",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_024.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-25",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_025.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-26",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_026.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-27",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_027.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-28",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_028.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-29",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_029.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-30",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_030.wav"
+    },
+    {
+        "Name": "UFO-SAMPLE3-31",
+        "OutputPath": "Output/_review/sounds/ufo/SAMPLE3_031.wav"
+    }
+]

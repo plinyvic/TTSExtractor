@@ -1,0 +1,46 @@
+[
+    {
+        "Name": "tts_sound_st_aircombat",
+        "SourceFile": "Assets/tts/sound/st_aircombat.mp3"
+    },
+    {
+        "Name": "tts_sound_st_aircombat3",
+        "SourceFile": "Assets/tts/sound/st_aircombat3.mp3"
+    },
+    {
+        "Name": "tts_sound_st_battlescape1",
+        "SourceFile": "Assets/tts/sound/st_battlescape1.mp3"
+    },
+    {
+        "Name": "tts_sound_st_battlescape2",
+        "SourceFile": "Assets/tts/sound/st_battlescape2.mp3"
+    },
+    {
+        "Name": "tts_sound_st_battlescape3",
+        "SourceFile": "Assets/tts/sound/st_battlescape3.mp3"
+    },
+    {
+        "Name": "tts_sound_st_geoscape1",
+        "SourceFile": "Assets/tts/sound/st_geoscape1.mp3"
+    },
+    {
+        "Name": "tts_sound_st_geoscape2",
+        "SourceFile": "Assets/tts/sound/st_geoscape2.mp3"
+    },
+    {
+        "Name": "tts_sound_st_geoscape3",
+        "SourceFile": "Assets/tts/sound/st_geoscape3.mp3"
+    },
+    {
+        "Name": "tts_sound_st_geoscape4",
+        "SourceFile": "Assets/tts/sound/st_geoscape4.mp3"
+    },
+    {
+        "Name": "tts_sound_st_geoscape5",
+        "SourceFile": "Assets/tts/sound/st_geoscape5.mp3"
+    },
+    {
+        "Name": "tts_sound_st_intro3",
+        "SourceFile": "Assets/tts/sound/st_intro3.mp3"
+    }
+]

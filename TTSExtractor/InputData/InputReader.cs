@@ -113,6 +113,17 @@ namespace TTSExtractor.InputData
                 }
             }
 
+            string[] fileConfigs = allFiles.Where(x => x.EndsWith("files.json")).ToArray();
+            foreach (string fileConfig in fileConfigs)
+            {
+                string jsonText = File.ReadAllText(fileConfig);
+                CopiedFile[] files = JsonConvert.DeserializeObject<FileInputData[]>(jsonText).Select(x => new CopiedFile(x)).ToArray();
+                foreach (CopiedFile file in files)
+                {
+                    manager.RegisterResource(file);
+                }
+            }
+
             string[] outputConfigs = allFiles.Where(x => x.EndsWith("output.json")).ToArray();
             foreach (string outputConfig in outputConfigs)
             {

@@ -1,0 +1,740 @@
+[
+    {
+        "Name": "TFTD-SAMPLE-0",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 0,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-1",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 1,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-2",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 2,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-3",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 3,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-4",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 4,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-5",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 5,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-6",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 6,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-7",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 7,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-8",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 8,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-9",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 9,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-10",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 10,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-11",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 11,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-12",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 12,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-13",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 13,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-14",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 14,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-15",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 15,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-16",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 16,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-17",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 17,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-18",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 18,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-19",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 19,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-20",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 20,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-21",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 21,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-22",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 22,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-23",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 23,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-24",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 24,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-25",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 25,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-26",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 26,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-27",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 27,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-28",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 28,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-29",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 29,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-30",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 30,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-31",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 31,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-32",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 32,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-33",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 33,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-34",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 34,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-35",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 35,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-36",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 36,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-37",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 37,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-38",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 38,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-39",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 39,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-40",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 40,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-41",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 41,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-42",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 42,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-43",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 43,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-44",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 44,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-45",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 45,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-46",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 46,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-47",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 47,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-48",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 48,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-49",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 49,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-50",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 50,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-51",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 51,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-52",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 52,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-53",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 53,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-54",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 54,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-55",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 55,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-56",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 56,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-57",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 57,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-58",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 58,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-59",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 59,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-60",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 60,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-61",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 61,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-62",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 62,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-63",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 63,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-64",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 64,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-65",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 65,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-66",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 66,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-67",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 67,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-68",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 68,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-69",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 69,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-70",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 70,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-71",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 71,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-72",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 72,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-73",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 73,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-74",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 74,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-75",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 75,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-76",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 76,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-77",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 77,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-78",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 78,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-79",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 79,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-80",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 80,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-81",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 81,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-82",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 82,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-83",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 83,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-84",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 84,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-85",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 85,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-86",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 86,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-87",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 87,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-88",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 88,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-89",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 89,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-90",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 90,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-91",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 91,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-92",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 92,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-93",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 93,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-94",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 94,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-95",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 95,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-96",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 96,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-97",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 97,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-98",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 98,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-99",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 99,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-100",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 100,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-101",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 101,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-102",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 102,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-103",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 103,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-104",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 104,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-105",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 105,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-106",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 106,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-107",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 107,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-108",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 108,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-109",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 109,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-110",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 110,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-111",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 111,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-112",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 112,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-113",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 113,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-114",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 114,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-115",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 115,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-116",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 116,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-117",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 117,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-118",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 118,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-119",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 119,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-120",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 120,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-121",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 121,
+        "RawSigned8": true
+    },
+    {
+        "Name": "TFTD-SAMPLE-122",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 122,
+        "RawSigned8": true
+    }
+]
