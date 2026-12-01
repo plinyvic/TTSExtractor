@@ -358,5 +358,57 @@
     {
         "Name": "tts_gfx_fire2",
         "OutputPath": "Output/graphics_new/gfx/fire2.bmp"
+    },
+    {
+        "Name": "tts_graph_alien_base",
+        "OutputPath": "Output/graphics_new/graph/alien_base.png"
+    },
+    {
+        "Name": "tts_graph_human_base",
+        "OutputPath": "Output/graphics_new/graph/human_base.png"
+    },
+    {
+        "Name": "tts_graph_sendicon",
+        "OutputPath": "Output/graphics_new/graph/sendicon.png"
+    },
+    {
+        "Name": "tts_graph_cannon",
+        "OutputPath": "Output/graphics_new/graph/cannon.bmp"
+    },
+    {
+        "Name": "tts_graph_med_missile",
+        "OutputPath": "Output/graphics_new/graph/med_missile.bmp"
+    },
+    {
+        "Name": "tts_graph_heavy_missile",
+        "OutputPath": "Output/graphics_new/graph/heavy_missile.bmp"
+    },
+    {
+        "Name": "tts_graph_laser",
+        "OutputPath": "Output/graphics_new/graph/laser.bmp"
+    },
+    {
+        "Name": "tts_graph_plasma",
+        "OutputPath": "Output/graphics_new/graph/plasma.bmp"
+    },
+    {
+        "Name": "tts_graph_fusion",
+        "OutputPath": "Output/graphics_new/graph/fusion.bmp"
+    },
+    {
+        "Name": "tts_graph_loadicon",
+        "OutputPath": "Output/graphics_new/graph/loadicon.bmp"
+    },
+    {
+        "Name": "tts_graph_graph_good",
+        "OutputPath": "Output/graphics_new/graph/graph_good.bmp"
+    },
+    {
+        "Name": "tts_graph_graph_bad",
+        "OutputPath": "Output/graphics_new/graph/graph_bad.bmp"
+    },
+    {
+        "Name": "tts_graph_graph_nochange",
+        "OutputPath": "Output/graphics_new/graph/graph_nochange.bmp"
     }
 ]

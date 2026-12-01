@@ -11,5 +11,9 @@
     {
         "SourceFile": "Palettes/UFO-JASC/PAL_GEOSCAPE.pal",
         "Name": "UFO-GEOSCAPE"
+    },
+    {
+        "SourceFile": "Palettes/UFO-JASC/PAL_UFOPAEDIA.pal",
+        "Name": "UFO-UFOPAEDIA"
     }
 ]

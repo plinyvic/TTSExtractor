@@ -350,5 +350,57 @@
     {
         "Name": "tts_gfx_fire2",
         "SourceFile": "Assets/tts/gfx/fire2.bmp"
+    },
+    {
+        "Name": "tts_graph_alien_base",
+        "SourceFile": "Assets/tts/graph/Alien basebits.bmp"
+    },
+    {
+        "Name": "tts_graph_human_base",
+        "SourceFile": "Assets/tts/graph/BASEBITS.bmp"
+    },
+    {
+        "Name": "tts_graph_sendicon",
+        "SourceFile": "Assets/tts/graph/sendicon.bmp"
+    },
+    {
+        "Name": "tts_graph_cannon",
+        "SourceFile": "Assets/tts/graph/cannon.bmp"
+    },
+    {
+        "Name": "tts_graph_med_missile",
+        "SourceFile": "Assets/tts/graph/med_missile.bmp"
+    },
+    {
+        "Name": "tts_graph_heavy_missile",
+        "SourceFile": "Assets/tts/graph/heavy_missile.bmp"
+    },
+    {
+        "Name": "tts_graph_laser",
+        "SourceFile": "Assets/tts/graph/laser.bmp"
+    },
+    {
+        "Name": "tts_graph_plasma",
+        "SourceFile": "Assets/tts/graph/plasma.bmp"
+    },
+    {
+        "Name": "tts_graph_fusion",
+        "SourceFile": "Assets/tts/graph/fusion.bmp"
+    },
+    {
+        "Name": "tts_graph_loadicon",
+        "SourceFile": "Assets/tts/graph/loadicon.bmp"
+    },
+    {
+        "Name": "tts_graph_graph_good",
+        "SourceFile": "Assets/tts/graph/graph_good.bmp"
+    },
+    {
+        "Name": "tts_graph_graph_bad",
+        "SourceFile": "Assets/tts/graph/graph_bad.bmp"
+    },
+    {
+        "Name": "tts_graph_graph_nochange",
+        "SourceFile": "Assets/tts/graph/graph_nochange.bmp"
     }
 ]

@@ -11,5 +11,9 @@
     {
         "SourceFile": "Palettes/TFTD-JASC/PAL_GEOSCAPE.pal",
         "Name": "TFTD-GEOSCAPE"
+    },
+    {
+        "SourceFile": "Palettes/TFTD-JASC/PAL_BASESCAPE.pal",
+        "Name": "TFTD-BASESCAPE"
     }
 ]

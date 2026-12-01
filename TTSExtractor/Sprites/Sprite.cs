@@ -65,8 +65,11 @@ namespace TTSExtractor.Sprites
         {
             if (input.CropX != null && input.CropY != null && input.CropWidth != null && input.CropHeight != null)
             {
-                var region = new Rectangle(input.CropX.Value, input.CropY.Value, input.CropWidth.Value, input.CropHeight.Value);
-                ContainedSprite.Mutate(x => x.Crop(region));
+                // the region may reach past the edges of the image, which leaves that part transparent
+                var cropped = new Image<Rgba32>(input.CropWidth.Value, input.CropHeight.Value);
+                var offset = new Point(-input.CropX.Value, -input.CropY.Value);
+                cropped.Mutate(x => x.DrawImage(ContainedSprite, offset, PixelColorBlendingMode.Normal, PixelAlphaCompositionMode.Src, 1f));
+                ContainedSprite = cropped;
             }
         }
 

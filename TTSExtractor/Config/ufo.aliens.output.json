@@ -1,0 +1,46 @@
+[
+    {
+        "Name": "UFO-ALIEN-GRAY",
+        "OutputPath": "Output/graphics_new/gui/ufo0.png"
+    },
+    {
+        "Name": "UFO-ALIEN-FLIER",
+        "OutputPath": "Output/graphics_new/gui/ufo1.png"
+    },
+    {
+        "Name": "UFO-ALIEN-VIPER",
+        "OutputPath": "Output/graphics_new/gui/ufo3.png"
+    },
+    {
+        "Name": "UFO-ALIEN-MUTANT",
+        "OutputPath": "Output/graphics_new/gui/ufo4.png"
+    },
+    {
+        "Name": "UFO-ALIEN-PHANTOM",
+        "OutputPath": "Output/graphics_new/gui/ufo5.png"
+    },
+    {
+        "Name": "UFO-ALIEN-AUTOMATON",
+        "OutputPath": "Output/graphics_new/gui/ufo8.png"
+    },
+    {
+        "Name": "UFO-ALIEN-AGGRESSOR",
+        "OutputPath": "Output/graphics_new/gui/ufo9.png"
+    },
+    {
+        "Name": "UFO-ALIEN-CLAWS",
+        "OutputPath": "Output/graphics_new/gui/ufo11.png"
+    },
+    {
+        "Name": "UFO-ALIEN-SPITTER",
+        "OutputPath": "Output/graphics_new/gui/ufo12.png"
+    },
+    {
+        "Name": "UFO-ALIEN-MECH",
+        "OutputPath": "Output/graphics_new/gui/ufo13.png"
+    },
+    {
+        "Name": "UFO-ALIEN-STONE",
+        "OutputPath": "Output/graphics_new/gui/ufo17.png"
+    }
+]

@@ -1,0 +1,46 @@
+[
+    {
+        "Name": "TFTD-ALIEN-FISHMAN",
+        "OutputPath": "Output/graphics_new/gui/ufo2.png"
+    },
+    {
+        "Name": "TFTD-ALIEN-CRABMAN",
+        "OutputPath": "Output/graphics_new/gui/ufo6.png"
+    },
+    {
+        "Name": "TFTD-ALIEN-SEA-DEMON",
+        "OutputPath": "Output/graphics_new/gui/ufo7.png"
+    },
+    {
+        "Name": "TFTD-ALIEN-DARK-ONE",
+        "OutputPath": "Output/graphics_new/gui/ufo10.png"
+    },
+    {
+        "Name": "TFTD-ALIEN-BEHEMOT",
+        "OutputPath": "Output/graphics_new/gui/ufo14.png"
+    },
+    {
+        "Name": "TFTD-ALIEN-LIVING-MACHINE",
+        "OutputPath": "Output/graphics_new/gui/ufo15.png"
+    },
+    {
+        "Name": "TFTD-ALIEN-BRAINIAC",
+        "OutputPath": "Output/graphics_new/gui/ufo16.png"
+    },
+    {
+        "Name": "TFTD-ALIEN-HORROR",
+        "OutputPath": "Output/graphics_new/gui/ufo18.png"
+    },
+    {
+        "Name": "TFTD-ALIEN-BLUE",
+        "OutputPath": "Output/graphics_new/gui/ufo22.png"
+    },
+    {
+        "Name": "TFTD-ALIEN-JELLY",
+        "OutputPath": "Output/graphics_new/gui/ufo24.png"
+    },
+    {
+        "Name": "TFTD-ALIEN-SHRIMP",
+        "OutputPath": "Output/graphics_new/gui/ufo25.png"
+    }
+]
