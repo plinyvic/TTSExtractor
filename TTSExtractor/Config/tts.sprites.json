@@ -1,227 +1,7 @@
 [
     {
-        "Name": "tts_gui_arm_inner",
-        "SourceFile": "Assets/tts/gui/arm_inner.bmp"
-    },
-    {
-        "Name": "tts_gui_arm_outter",
-        "SourceFile": "Assets/tts/gui/arm_outter.bmp"
-    },
-    {
-        "Name": "tts_gui_arrow",
-        "SourceFile": "Assets/tts/gui/arrow.bmp"
-    },
-    {
-        "Name": "tts_gui_b",
-        "SourceFile": "Assets/tts/gui/b.bmp"
-    },
-    {
-        "Name": "tts_gui_base_brown",
-        "SourceFile": "Assets/tts/gui/base_brown.bmp"
-    },
-    {
-        "Name": "tts_gui_base_green",
-        "SourceFile": "Assets/tts/gui/base_green.bmp"
-    },
-    {
-        "Name": "tts_gui_base_red",
-        "SourceFile": "Assets/tts/gui/base_red.bmp"
-    },
-    {
-        "Name": "tts_gui_bl",
-        "SourceFile": "Assets/tts/gui/bl.bmp"
-    },
-    {
-        "Name": "tts_gui_black",
-        "SourceFile": "Assets/tts/gui/black.bmp"
-    },
-    {
-        "Name": "tts_gui_br",
-        "SourceFile": "Assets/tts/gui/br.bmp"
-    },
-    {
-        "Name": "tts_gui_br_inner",
-        "SourceFile": "Assets/tts/gui/br_inner.bmp"
-    },
-    {
-        "Name": "tts_gui_br_outter",
-        "SourceFile": "Assets/tts/gui/br_outter.bmp"
-    },
-    {
-        "Name": "tts_gui_downarrow",
-        "SourceFile": "Assets/tts/gui/downarrow.bmp"
-    },
-    {
-        "Name": "tts_gui_downarrowp",
-        "SourceFile": "Assets/tts/gui/downarrowp.bmp"
-    },
-    {
-        "Name": "tts_gui_fa_inner",
-        "SourceFile": "Assets/tts/gui/fa_inner.bmp"
-    },
-    {
-        "Name": "tts_gui_fa_outter",
-        "SourceFile": "Assets/tts/gui/fa_outter.bmp"
-    },
-    {
-        "Name": "tts_gui_gbuttonpxcom",
-        "SourceFile": "Assets/tts/gui/gbuttonpxcom.bmp"
-    },
-    {
-        "Name": "tts_gui_gbuttonpxcom_small",
-        "SourceFile": "Assets/tts/gui/gbuttonpxcom_small.bmp"
-    },
-    {
-        "Name": "tts_gui_gbuttonxcom",
-        "SourceFile": "Assets/tts/gui/gbuttonxcom.bmp"
-    },
-    {
-        "Name": "tts_gui_gbuttonxcom_small",
-        "SourceFile": "Assets/tts/gui/gbuttonxcom_small.bmp"
-    },
-    {
-        "Name": "tts_gui_gpanelxcom",
-        "SourceFile": "Assets/tts/gui/gpanelxcom.bmp"
-    },
-    {
-        "Name": "tts_gui_gray",
-        "SourceFile": "Assets/tts/gui/gray.bmp"
-    },
-    {
-        "Name": "tts_gui_green_inner",
-        "SourceFile": "Assets/tts/gui/green_inner.bmp"
-    },
-    {
-        "Name": "tts_gui_green_outter",
-        "SourceFile": "Assets/tts/gui/green_outter.bmp"
-    },
-    {
-        "Name": "tts_gui_highlight",
-        "SourceFile": "Assets/tts/gui/highlight.bmp"
-    },
-    {
-        "Name": "tts_gui_highlight2",
-        "SourceFile": "Assets/tts/gui/highlight2.bmp"
-    },
-    {
-        "Name": "tts_gui_l",
-        "SourceFile": "Assets/tts/gui/l.bmp"
-    },
-    {
-        "Name": "tts_gui_overview",
-        "SourceFile": "Assets/tts/gui/overview.bmp"
-    },
-    {
-        "Name": "tts_gui_psy_inner",
-        "SourceFile": "Assets/tts/gui/psy_inner.bmp"
-    },
-    {
-        "Name": "tts_gui_psy_outter",
-        "SourceFile": "Assets/tts/gui/psy_outter.bmp"
-    },
-    {
-        "Name": "tts_gui_purple_inner",
-        "SourceFile": "Assets/tts/gui/purple_inner.bmp"
-    },
-    {
-        "Name": "tts_gui_purple_outter",
-        "SourceFile": "Assets/tts/gui/purple_outter.bmp"
-    },
-    {
-        "Name": "tts_gui_r",
-        "SourceFile": "Assets/tts/gui/r.bmp"
-    },
-    {
-        "Name": "tts_gui_re_inner",
-        "SourceFile": "Assets/tts/gui/re_inner.bmp"
-    },
-    {
-        "Name": "tts_gui_re_outter",
-        "SourceFile": "Assets/tts/gui/re_outter.bmp"
-    },
-    {
-        "Name": "tts_gui_red_half_transp",
-        "SourceFile": "Assets/tts/gui/red_half_transp.bmp"
-    },
-    {
-        "Name": "tts_gui_red_inner",
-        "SourceFile": "Assets/tts/gui/red_inner.bmp"
-    },
-    {
-        "Name": "tts_gui_red_outter",
-        "SourceFile": "Assets/tts/gui/red_outter.bmp"
-    },
-    {
-        "Name": "tts_gui_sbuttonpufo",
-        "SourceFile": "Assets/tts/gui/sbuttonpufo.bmp"
-    },
-    {
-        "Name": "tts_gui_sbuttonpxcom",
-        "SourceFile": "Assets/tts/gui/sbuttonpxcom.bmp"
-    },
-    {
-        "Name": "tts_gui_sbuttonufo",
-        "SourceFile": "Assets/tts/gui/sbuttonufo.bmp"
-    },
-    {
-        "Name": "tts_gui_sbuttonxcom",
-        "SourceFile": "Assets/tts/gui/sbuttonxcom.bmp"
-    },
-    {
-        "Name": "tts_gui_st_outter",
-        "SourceFile": "Assets/tts/gui/st_outter.bmp"
-    },
-    {
-        "Name": "tts_gui_t",
-        "SourceFile": "Assets/tts/gui/t.bmp"
-    },
-    {
-        "Name": "tts_gui_ta_inner",
-        "SourceFile": "Assets/tts/gui/ta_inner.bmp"
-    },
-    {
-        "Name": "tts_gui_ta_outter",
-        "SourceFile": "Assets/tts/gui/ta_outter.bmp"
-    },
-    {
-        "Name": "tts_gui_tl",
-        "SourceFile": "Assets/tts/gui/tl.bmp"
-    },
-    {
-        "Name": "tts_gui_tr",
-        "SourceFile": "Assets/tts/gui/tr.bmp"
-    },
-    {
-        "Name": "tts_gui_transparent1",
-        "SourceFile": "Assets/tts/gui/transparent1.bmp"
-    },
-    {
-        "Name": "tts_gui_transparent2",
-        "SourceFile": "Assets/tts/gui/transparent2.bmp"
-    },
-    {
-        "Name": "tts_gui_uparrow",
-        "SourceFile": "Assets/tts/gui/uparrow.bmp"
-    },
-    {
-        "Name": "tts_gui_uparrowp",
-        "SourceFile": "Assets/tts/gui/uparrowp.bmp"
-    },
-    {
-        "Name": "tts_gui_yellow_inner",
-        "SourceFile": "Assets/tts/gui/yellow_inner.bmp"
-    },
-    {
-        "Name": "tts_gui_yellow_outter",
-        "SourceFile": "Assets/tts/gui/yellow_outter.bmp"
-    },
-    {
         "Name": "tts_cursor",
         "SourceFile": "Assets/tts/cursor/cursor.bmp"
-    },
-    {
-        "Name": "tts_newgui",
-        "SourceFile": "Assets/tts/battle/newgui.png"
     },
     {
         "Name": "tts_gui_back01_24",
@@ -272,10 +52,6 @@
         "SourceFile": "Assets/tts/placeholders/back11.png"
     },
     {
-        "Name": "tts_placeholder_back12",
-        "SourceFile": "Assets/tts/placeholders/back12.png"
-    },
-    {
         "Name": "tts_placeholder_back_ufo01_24",
         "SourceFile": "Assets/tts/placeholders/back_ufo01_24.png"
     },
@@ -286,10 +62,6 @@
     {
         "Name": "tts_placeholder_back_ufo05",
         "SourceFile": "Assets/tts/placeholders/back_ufo05.png"
-    },
-    {
-        "Name": "tts_placeholder_back_ufo06",
-        "SourceFile": "Assets/tts/placeholders/back_ufo06.png"
     },
     {
         "Name": "tts_gfx_HIT0",
@@ -402,18 +174,6 @@
     {
         "Name": "tts_graph_loadicon",
         "SourceFile": "Assets/tts/graph/loadicon.bmp"
-    },
-    {
-        "Name": "tts_graph_graph_good",
-        "SourceFile": "Assets/tts/graph/graph_good.bmp"
-    },
-    {
-        "Name": "tts_graph_graph_bad",
-        "SourceFile": "Assets/tts/graph/graph_bad.bmp"
-    },
-    {
-        "Name": "tts_graph_graph_nochange",
-        "SourceFile": "Assets/tts/graph/graph_nochange.bmp"
     },
     {
         "Name": "tts_gfx_underwater_tint",
