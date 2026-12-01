@@ -1,0 +1,236 @@
+[
+    {
+        "Name": "tftd_sfx_u_walk_wood_1",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 2,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_walk_wood_2",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 3,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_walk_organic_1",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 6,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_walk_organic_2",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 7,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_tank_move",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 12,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_b_harpoon_hit",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 16,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_b_harpoon_fire",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 19,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_b_heavy_hit",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 21,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_b_gas_cannon_hit",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 22,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_b_heavy_fire",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 23,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_b_gas_cannon_fire",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 24,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_displacer_fire",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 25,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_explosion",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 29,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_b_gauss_cannon",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 33,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_b_gauss_rifle",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 34,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_b_gauss_pistol",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 35,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_b_sonic_rifle",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 36,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_b_sonic_cannon",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 37,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_b_sonic_pistol",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 38,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_thermal_fire",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 41,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_item_land_underwater",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 44,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_underwater_loop",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 48,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_b_darkone_attack",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 89,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_b_darkone_hit",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 90,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_melee",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 91,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_death_blue",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 101,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_death_fishman",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 102,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_death_brainiac",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 103,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_death_crabman",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 104,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_death_seademon",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 105,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_death_horror",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 106,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_death_darkone",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 107,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_death_livingmachine",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 108,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_death_behemot",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 109,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_death_jelly",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 110,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_b_jelly_attack",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 111,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_walk_behemot",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 113,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_walk_tent",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 115,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_walk_hal_xar",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 116,
+        "RawSigned8": true
+    }
+]

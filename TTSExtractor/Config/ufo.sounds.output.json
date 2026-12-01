@@ -1,0 +1,238 @@
+[
+    {
+        "Name": "ufo_sfx_click1",
+        "OutputPath": "Output/sound/click1.mp3"
+    },
+    {
+        "Name": "ufo_sfx_geo_cannon",
+        "OutputPath": "Output/sound/geo_cannon.mp3"
+    },
+    {
+        "Name": "ufo_sfx_geo_missile_fire",
+        "OutputPath": "Output/sound/geo_missile_fire.mp3"
+    },
+    {
+        "Name": "ufo_sfx_click2",
+        "OutputPath": "Output/sound/click2.mp3"
+    },
+    {
+        "Name": "ufo_sfx_geo_laser",
+        "OutputPath": "Output/sound/geo_laser.mp3"
+    },
+    {
+        "Name": "ufo_sfx_geo_laser",
+        "OutputPath": "Output/sound/geo_ufoattack.mp3"
+    },
+    {
+        "Name": "ufo_sfx_geo_plasma",
+        "OutputPath": "Output/sound/geo_plasma.mp3"
+    },
+    {
+        "Name": "ufo_sfx_geo_ufohit",
+        "OutputPath": "Output/sound/geo_ufohit.mp3"
+    },
+    {
+        "Name": "ufo_sfx_geo_ufodestroyed",
+        "OutputPath": "Output/sound/geo_ufodestroyed.mp3"
+    },
+    {
+        "Name": "ufo_sfx_geo_planehit",
+        "OutputPath": "Output/sound/geo_planehit.mp3"
+    },
+    {
+        "Name": "ufo_sfx_walk_viper",
+        "OutputPath": "Output/sound/walk_viper.mp3"
+    },
+    {
+        "Name": "ufo_sfx_b_cannon_fire",
+        "OutputPath": "Output/sound/b_cannon_fire.mp3"
+    },
+    {
+        "Name": "ufo_sfx_door_barn",
+        "OutputPath": "Output/sound/door_barn.mp3"
+    },
+    {
+        "Name": "ufo_sfx_b_normal_fire",
+        "OutputPath": "Output/sound/b_normal_fire.mp3"
+    },
+    {
+        "Name": "ufo_sfx_large_explosion",
+        "OutputPath": "Output/sound/large_explosion.mp3"
+    },
+    {
+        "Name": "ufo_sfx_death_mutant",
+        "OutputPath": "Output/sound/death_mutant.mp3"
+    },
+    {
+        "Name": "ufo_sfx_death_spitter",
+        "OutputPath": "Output/sound/death_spitter.mp3"
+    },
+    {
+        "Name": "ufo_sfx_death_viper",
+        "OutputPath": "Output/sound/death_viper.mp3"
+    },
+    {
+        "Name": "ufo_sfx_death_phantom",
+        "OutputPath": "Output/sound/death_phantom.mp3"
+    },
+    {
+        "Name": "ufo_sfx_death_gray",
+        "OutputPath": "Output/sound/death_gray.mp3"
+    },
+    {
+        "Name": "ufo_sfx_b_laser_fire",
+        "OutputPath": "Output/sound/b_laser_fire.mp3"
+    },
+    {
+        "Name": "ufo_sfx_move_tank",
+        "OutputPath": "Output/sound/move_tank.mp3"
+    },
+    {
+        "Name": "ufo_sfx_move_hover",
+        "OutputPath": "Output/sound/move_hover.mp3"
+    },
+    {
+        "Name": "ufo_sfx_b_reload",
+        "OutputPath": "Output/sound/b_reload.mp3"
+    },
+    {
+        "Name": "ufo_sfx_b_plasma_fire",
+        "OutputPath": "Output/sound/b_plasma_fire.mp3"
+    },
+    {
+        "Name": "ufo_sfx_b_laser_hit",
+        "OutputPath": "Output/sound/b_laser_hit.mp3"
+    },
+    {
+        "Name": "ufo_sfx_door_ufomain",
+        "OutputPath": "Output/sound/door_ufomain.mp3"
+    },
+    {
+        "Name": "ufo_sfx_door_inner",
+        "OutputPath": "Output/sound/door_inner.mp3"
+    },
+    {
+        "Name": "ufo_sfx_b_normal_hit",
+        "OutputPath": "Output/sound/b_normal_hit.mp3"
+    },
+    {
+        "Name": "ufo_sfx_death_machine",
+        "OutputPath": "Output/sound/death_machine.wav"
+    },
+    {
+        "Name": "ufo_sfx_walk_metal1",
+        "OutputPath": "Output/sound/walk_metal1.mp3"
+    },
+    {
+        "Name": "ufo_sfx_walk_metal2",
+        "OutputPath": "Output/sound/walk_metal2.mp3"
+    },
+    {
+        "Name": "ufo_sfx_walk_ground1",
+        "OutputPath": "Output/sound/walk_ground1.mp3"
+    },
+    {
+        "Name": "ufo_sfx_walk_ground2",
+        "OutputPath": "Output/sound/walk_ground2.mp3"
+    },
+    {
+        "Name": "ufo_sfx_walk_martian1",
+        "OutputPath": "Output/sound/walk_martian1.mp3"
+    },
+    {
+        "Name": "ufo_sfx_walk_martian2",
+        "OutputPath": "Output/sound/walk_martian2.mp3"
+    },
+    {
+        "Name": "ufo_sfx_walk_water1",
+        "OutputPath": "Output/sound/walk_water1.mp3"
+    },
+    {
+        "Name": "ufo_sfx_walk_water2",
+        "OutputPath": "Output/sound/walk_water2.mp3"
+    },
+    {
+        "Name": "ufo_sfx_walk_sand1",
+        "OutputPath": "Output/sound/walk_sand1.mp3"
+    },
+    {
+        "Name": "ufo_sfx_walk_sand2",
+        "OutputPath": "Output/sound/walk_sand2.mp3"
+    },
+    {
+        "Name": "ufo_sfx_walk_snow1",
+        "OutputPath": "Output/sound/walk_snow1.mp3"
+    },
+    {
+        "Name": "ufo_sfx_walk_snow2",
+        "OutputPath": "Output/sound/walk_snow2.mp3"
+    },
+    {
+        "Name": "ufo_sfx_psy_attack",
+        "OutputPath": "Output/sound/psy_attack.mp3"
+    },
+    {
+        "Name": "ufo_sfx_place",
+        "OutputPath": "Output/sound/place.mp3"
+    },
+    {
+        "Name": "ufo_sfx_throw",
+        "OutputPath": "Output/sound/throw.mp3"
+    },
+    {
+        "Name": "ufo_sfx_death_x_m1",
+        "OutputPath": "Output/sound/death_x_m1.mp3"
+    },
+    {
+        "Name": "ufo_sfx_death_x_m2",
+        "OutputPath": "Output/sound/death_x_m2.mp3"
+    },
+    {
+        "Name": "ufo_sfx_death_x_m3",
+        "OutputPath": "Output/sound/death_x_m3.mp3"
+    },
+    {
+        "Name": "ufo_sfx_death_x_f1",
+        "OutputPath": "Output/sound/death_x_f1.mp3"
+    },
+    {
+        "Name": "ufo_sfx_death_x_f2",
+        "OutputPath": "Output/sound/death_x_f2.mp3"
+    },
+    {
+        "Name": "ufo_sfx_death_x_f3",
+        "OutputPath": "Output/sound/death_x_f3.mp3"
+    },
+    {
+        "Name": "ufo_sfx_walk_stone",
+        "OutputPath": "Output/sound/walk_stone.mp3"
+    },
+    {
+        "Name": "ufo_sfx_b_aggressor_attack",
+        "OutputPath": "Output/sound/b_aggressor_attack.wav"
+    },
+    {
+        "Name": "ufo_sfx_b_claws_attack",
+        "OutputPath": "Output/sound/b_claws_attack.wav"
+    },
+    {
+        "Name": "ufo_sfx_b_stone_attack",
+        "OutputPath": "Output/sound/b_stone_attack.wav"
+    },
+    {
+        "Name": "ufo_sfx_b_spitter_attack",
+        "OutputPath": "Output/sound/b_spitter_attack.wav"
+    },
+    {
+        "Name": "ufo_sfx_b_rocket",
+        "OutputPath": "Output/sound/b_rocket.wav"
+    },
+    {
+        "Name": "ufo_sfx_b_blaster_launch",
+        "OutputPath": "Output/sound/b_blaster_launch.wav"
+    },
+    {
+        "Name": "ufo_sfx_b_stun_melee",
+        "OutputPath": "Output/sound/b_stun_melee.wav"
+    }
+]

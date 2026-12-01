@@ -1,0 +1,170 @@
+[
+    {
+        "Name": "tftd_sfx_u_walk_wood_1",
+        "OutputPath": "Output/sound/u_walk_wood_1.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_walk_wood_2",
+        "OutputPath": "Output/sound/u_walk_wood_2.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_walk_organic_1",
+        "OutputPath": "Output/sound/u_walk_organic_1.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_walk_organic_2",
+        "OutputPath": "Output/sound/u_walk_organic_2.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_tank_move",
+        "OutputPath": "Output/sound/u_tank_move.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_b_harpoon_hit",
+        "OutputPath": "Output/sound/u_b_harpoon_hit.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_b_harpoon_fire",
+        "OutputPath": "Output/sound/u_b_harpoon_fire.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_b_heavy_hit",
+        "OutputPath": "Output/sound/u_b_heavy_hit.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_b_gas_cannon_hit",
+        "OutputPath": "Output/sound/u_b_gas_cannon_hit.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_b_heavy_fire",
+        "OutputPath": "Output/sound/u_b_heavy_fire.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_b_heavy_fire",
+        "OutputPath": "Output/sound/u_b_torpedoe_fire.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_b_gas_cannon_fire",
+        "OutputPath": "Output/sound/u_b_gas_cannon_fire.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_displacer_fire",
+        "OutputPath": "Output/sound/u_displacer_fire.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_explosion",
+        "OutputPath": "Output/sound/u_explosion.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_b_gauss_cannon",
+        "OutputPath": "Output/sound/u_b_gauss_cannon.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_b_gauss_rifle",
+        "OutputPath": "Output/sound/u_b_gauss_rifle.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_b_gauss_pistol",
+        "OutputPath": "Output/sound/u_b_gauss_pistol.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_b_sonic_rifle",
+        "OutputPath": "Output/sound/u_b_sonic_rifle.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_b_sonic_cannon",
+        "OutputPath": "Output/sound/u_b_sonic_cannon.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_b_sonic_pistol",
+        "OutputPath": "Output/sound/u_b_sonic_pistol.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_thermal_fire",
+        "OutputPath": "Output/sound/u_thermal_fire.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_item_land_underwater",
+        "OutputPath": "Output/sound/u_item_land_underwater.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_underwater_loop",
+        "OutputPath": "Output/sound/u_underwater_loop.mp3"
+    },
+    {
+        "Name": "tftd_sfx_u_b_darkone_attack",
+        "OutputPath": "Output/sound/u_b_darkone_attack.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_b_darkone_hit",
+        "OutputPath": "Output/sound/u_b_darkone_hit.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_melee",
+        "OutputPath": "Output/sound/u_melee.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_melee",
+        "OutputPath": "Output/sound/u_melee_organic.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_death_blue",
+        "OutputPath": "Output/sound/u_death_blue.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_death_fishman",
+        "OutputPath": "Output/sound/u_death_fishman.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_death_brainiac",
+        "OutputPath": "Output/sound/u_death_brainiac.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_death_crabman",
+        "OutputPath": "Output/sound/u_death_crabman.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_death_seademon",
+        "OutputPath": "Output/sound/u_death_seademon.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_death_horror",
+        "OutputPath": "Output/sound/u_death_horror.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_death_darkone",
+        "OutputPath": "Output/sound/u_death_darkone.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_death_livingmachine",
+        "OutputPath": "Output/sound/u_death_livingmachine.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_death_behemot",
+        "OutputPath": "Output/sound/u_death_behemot.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_death_jelly",
+        "OutputPath": "Output/sound/u_death_jelly.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_death_jelly",
+        "OutputPath": "Output/sound/u_death_shrimp.wav"
+    },
+    {
+        "Name": "tftd_sfx_b_jelly_attack",
+        "OutputPath": "Output/sound/b_jelly_attack.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_walk_behemot",
+        "OutputPath": "Output/sound/u_walk_behemot.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_walk_tent",
+        "OutputPath": "Output/sound/u_walk_tent.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_walk_hal_xar",
+        "OutputPath": "Output/sound/u_walk_hal_xar.wav"
+    }
+]

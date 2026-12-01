@@ -1,0 +1,292 @@
+[
+    {
+        "Name": "ufo_sfx_click1",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE.CAT",
+        "Index": 0
+    },
+    {
+        "Name": "ufo_sfx_geo_cannon",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE.CAT",
+        "Index": 4
+    },
+    {
+        "Name": "ufo_sfx_geo_missile_fire",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE.CAT",
+        "Index": 5
+    },
+    {
+        "Name": "ufo_sfx_click2",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE.CAT",
+        "Index": 6
+    },
+    {
+        "Name": "ufo_sfx_geo_laser",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE.CAT",
+        "Index": 8
+    },
+    {
+        "Name": "ufo_sfx_geo_plasma",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE.CAT",
+        "Index": 9
+    },
+    {
+        "Name": "ufo_sfx_geo_ufohit",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE.CAT",
+        "Index": 10
+    },
+    {
+        "Name": "ufo_sfx_geo_ufodestroyed",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE.CAT",
+        "Index": 11
+    },
+    {
+        "Name": "ufo_sfx_geo_planehit",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE.CAT",
+        "Index": 12
+    },
+    {
+        "Name": "ufo_sfx_walk_viper",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 0
+    },
+    {
+        "Name": "ufo_sfx_b_cannon_fire",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 2
+    },
+    {
+        "Name": "ufo_sfx_door_barn",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 3
+    },
+    {
+        "Name": "ufo_sfx_b_normal_fire",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 4
+    },
+    {
+        "Name": "ufo_sfx_large_explosion",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 5
+    },
+    {
+        "Name": "ufo_sfx_death_mutant",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 6
+    },
+    {
+        "Name": "ufo_sfx_death_spitter",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 7
+    },
+    {
+        "Name": "ufo_sfx_death_viper",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 8
+    },
+    {
+        "Name": "ufo_sfx_death_phantom",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 9
+    },
+    {
+        "Name": "ufo_sfx_death_gray",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 10
+    },
+    {
+        "Name": "ufo_sfx_b_laser_fire",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 11
+    },
+    {
+        "Name": "ufo_sfx_move_tank",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 14
+    },
+    {
+        "Name": "ufo_sfx_move_hover",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 15
+    },
+    {
+        "Name": "ufo_sfx_b_reload",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 17
+    },
+    {
+        "Name": "ufo_sfx_b_plasma_fire",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 18
+    },
+    {
+        "Name": "ufo_sfx_b_laser_hit",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 19
+    },
+    {
+        "Name": "ufo_sfx_door_ufomain",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 20
+    },
+    {
+        "Name": "ufo_sfx_door_inner",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 21
+    },
+    {
+        "Name": "ufo_sfx_b_normal_hit",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 22
+    },
+    {
+        "Name": "ufo_sfx_death_machine",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 23
+    },
+    {
+        "Name": "ufo_sfx_walk_metal1",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 24
+    },
+    {
+        "Name": "ufo_sfx_walk_metal2",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 25
+    },
+    {
+        "Name": "ufo_sfx_walk_ground1",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 26
+    },
+    {
+        "Name": "ufo_sfx_walk_ground2",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 27
+    },
+    {
+        "Name": "ufo_sfx_walk_martian1",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 28
+    },
+    {
+        "Name": "ufo_sfx_walk_martian2",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 29
+    },
+    {
+        "Name": "ufo_sfx_walk_water1",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 30
+    },
+    {
+        "Name": "ufo_sfx_walk_water2",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 31
+    },
+    {
+        "Name": "ufo_sfx_walk_sand1",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 32
+    },
+    {
+        "Name": "ufo_sfx_walk_sand2",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 33
+    },
+    {
+        "Name": "ufo_sfx_walk_snow1",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 34
+    },
+    {
+        "Name": "ufo_sfx_walk_snow2",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 35
+    },
+    {
+        "Name": "ufo_sfx_psy_attack",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 36
+    },
+    {
+        "Name": "ufo_sfx_place",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 38
+    },
+    {
+        "Name": "ufo_sfx_throw",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 39
+    },
+    {
+        "Name": "ufo_sfx_death_x_m1",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 41
+    },
+    {
+        "Name": "ufo_sfx_death_x_m2",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 42
+    },
+    {
+        "Name": "ufo_sfx_death_x_m3",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 43
+    },
+    {
+        "Name": "ufo_sfx_death_x_f1",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 44
+    },
+    {
+        "Name": "ufo_sfx_death_x_f2",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 45
+    },
+    {
+        "Name": "ufo_sfx_death_x_f3",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 46
+    },
+    {
+        "Name": "ufo_sfx_walk_stone",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 47
+    },
+    {
+        "Name": "ufo_sfx_b_aggressor_attack",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 48
+    },
+    {
+        "Name": "ufo_sfx_b_claws_attack",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 49
+    },
+    {
+        "Name": "ufo_sfx_b_stone_attack",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 50
+    },
+    {
+        "Name": "ufo_sfx_b_spitter_attack",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 51
+    },
+    {
+        "Name": "ufo_sfx_b_rocket",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 52
+    },
+    {
+        "Name": "ufo_sfx_b_blaster_launch",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 53
+    },
+    {
+        "Name": "ufo_sfx_b_stun_melee",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 54
+    }
+]
