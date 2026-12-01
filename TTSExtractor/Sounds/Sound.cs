@@ -63,7 +63,7 @@ namespace TTSExtractor.Sounds
 
         public void SaveResource(string path)
         {
-            Ffmpeg.SaveWav(WavBytes, path);
+            AudioFile.Save(WavBytes, path);
         }
     }
 }

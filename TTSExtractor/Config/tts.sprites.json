@@ -352,6 +352,18 @@
         "SourceFile": "Assets/tts/gfx/fire2.bmp"
     },
     {
+        "Name": "tts_gfx_fire3",
+        "SourceFile": "Assets/tts/gfx/fire3.bmp"
+    },
+    {
+        "Name": "tts_gfx_fire4",
+        "SourceFile": "Assets/tts/gfx/fire4.bmp"
+    },
+    {
+        "Name": "tts_gfx_fire5",
+        "SourceFile": "Assets/tts/gfx/fire5.bmp"
+    },
+    {
         "Name": "tts_graph_alien_base",
         "SourceFile": "Assets/tts/graph/Alien basebits.bmp"
     },
@@ -402,5 +414,9 @@
     {
         "Name": "tts_graph_graph_nochange",
         "SourceFile": "Assets/tts/graph/graph_nochange.bmp"
+    },
+    {
+        "Name": "tts_gfx_underwater_tint",
+        "SourceFile": "Assets/tts/gfx/underwater_tint.png"
     }
 ]
