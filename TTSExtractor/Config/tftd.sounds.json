@@ -68,7 +68,7 @@
     {
         "Name": "tftd_sfx_u_displacer_fire",
         "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
-        "Index": 25,
+        "Index": 26,
         "RawSigned8": true
     },
     {
@@ -231,6 +231,24 @@
         "Name": "tftd_sfx_u_walk_hal_xar",
         "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
         "Index": 116,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_door_port",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 46,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_quickinfo_beep",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 98,
+        "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_new_turn",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 120,
         "RawSigned8": true
     }
 ]

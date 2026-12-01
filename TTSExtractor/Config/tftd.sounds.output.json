@@ -166,5 +166,21 @@
     {
         "Name": "tftd_sfx_u_walk_hal_xar",
         "OutputPath": "Output/sound/u_walk_hal_xar.wav"
+    },
+    {
+        "Name": "tftd_sfx_door_port",
+        "OutputPath": "Output/sound/door_port.wav"
+    },
+    {
+        "Name": "tftd_sfx_door_port",
+        "OutputPath": "Output/sound/u_door.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_quickinfo_beep",
+        "OutputPath": "Output/sound/u_quickinfo_beep.wav"
+    },
+    {
+        "Name": "tftd_sfx_new_turn",
+        "OutputPath": "Output/sound/new_turn.wav"
     }
 ]

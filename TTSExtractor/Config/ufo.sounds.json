@@ -288,5 +288,15 @@
         "Name": "ufo_sfx_b_stun_melee",
         "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
         "Index": 54
+    },
+    {
+        "Name": "ufo_sfx_b_cannon_hit",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 13
+    },
+    {
+        "Name": "ufo_sfx_window_open",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE.CAT",
+        "Index": 2
     }
 ]

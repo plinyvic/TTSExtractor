@@ -234,5 +234,21 @@
     {
         "Name": "ufo_sfx_b_stun_melee",
         "OutputPath": "Output/sound/b_stun_melee.wav"
+    },
+    {
+        "Name": "ufo_sfx_b_cannon_hit",
+        "OutputPath": "Output/sound/b_cannon_hit.mp3"
+    },
+    {
+        "Name": "ufo_sfx_geo_laser",
+        "OutputPath": "Output/sound/geo_laser2.mp3"
+    },
+    {
+        "Name": "ufo_sfx_move_hover",
+        "OutputPath": "Output/sound/walk_flier.wav"
+    },
+    {
+        "Name": "ufo_sfx_window_open",
+        "OutputPath": "Output/sound/window_open.wav"
     }
 ]
