@@ -6,6 +6,7 @@ using System.Text;
 using System.Threading.Tasks;
 using TTSExtractor.Palletes;
 using TTSExtractor.Resource;
+using TTSExtractor.Sounds;
 using TTSExtractor.Sprites;
 
 namespace TTSExtractor.InputData
@@ -98,6 +99,17 @@ namespace TTSExtractor.InputData
                 foreach (SpriteSheet spriteSheet in spriteSheets)
                 {
                     manager.RegisterResource(spriteSheet);
+                }
+            }
+
+            string[] soundConfigs = allFiles.Where(x => x.EndsWith("sounds.json")).ToArray();
+            foreach (string soundConfig in soundConfigs)
+            {
+                string jsonText = File.ReadAllText(soundConfig);
+                Sound[] sounds = JsonConvert.DeserializeObject<SoundInputData[]>(jsonText).Select(x => new Sound(x)).ToArray();
+                foreach (Sound sound in sounds)
+                {
+                    manager.RegisterResource(sound);
                 }
             }
 
