@@ -1,0 +1,86 @@
+[
+    {
+        "Name": "music_st_u_geo1",
+        "SourceFile": "Assets/Custom/Music/Skyhawk-TFTD-Super-CM32L-Music/SOUND/GMGEO1.ogg"
+    },
+    {
+        "Name": "music_st_u_geo2",
+        "SourceFile": "Assets/Custom/Music/Skyhawk-TFTD-Super-CM32L-Music/SOUND/GMGEO2.ogg"
+    },
+    {
+        "Name": "music_st_u_geo3",
+        "SourceFile": "Assets/Custom/Music/Skyhawk-TFTD-Super-CM32L-Music/SOUND/GMGEO3.ogg"
+    },
+    {
+        "Name": "music_st_u_geo4",
+        "SourceFile": "Assets/Custom/Music/Skyhawk-TFTD-Super-CM32L-Music/SOUND/GMGEO4.ogg"
+    },
+    {
+        "Name": "music_st_u_geo5",
+        "SourceFile": "Assets/Custom/Music/Skyhawk-TFTD-Super-CM32L-Music/SOUND/GMGEO5.ogg"
+    },
+    {
+        "Name": "music_st_u_geo6",
+        "SourceFile": "Assets/Custom/Music/Skyhawk-TFTD-Super-CM32L-Music/SOUND/GMGEO6.ogg"
+    },
+    {
+        "Name": "music_st_u_battle1",
+        "SourceFile": "Assets/Custom/Music/Skyhawk-TFTD-Super-CM32L-Music/SOUND/GMTACDRY.ogg"
+    },
+    {
+        "Name": "music_st_u_battle2",
+        "SourceFile": "Assets/Custom/Music/Skyhawk-TFTD-Super-CM32L-Music/SOUND/GMTACWET.ogg"
+    },
+    {
+        "Name": "music_st_u_air1",
+        "SourceFile": "Assets/Custom/Music/Skyhawk-TFTD-Super-CM32L-Music/SOUND/GMINTER1.ogg"
+    },
+    {
+        "Name": "music_st_u_air2",
+        "SourceFile": "Assets/Custom/Music/Skyhawk-TFTD-Super-CM32L-Music/SOUND/GMINTER2.ogg"
+    },
+    {
+        "Name": "music_st_u_air3",
+        "SourceFile": "Assets/Custom/Music/Skyhawk-TFTD-Super-CM32L-Music/SOUND/GMINTER3.ogg"
+    },
+    {
+        "Name": "music_st_briefing1",
+        "SourceFile": "Assets/Custom/Music/Skyhawk-UFO-Super-CM32L-Music/SOUND/GMDEFEND.ogg"
+    },
+    {
+        "Name": "music_st_briefing2",
+        "SourceFile": "Assets/Custom/Music/Skyhawk-UFO-Super-CM32L-Music/SOUND/GMENBASE.ogg"
+    },
+    {
+        "Name": "music_st_briefing3",
+        "SourceFile": "Assets/Custom/Music/Skyhawk-TFTD-Super-CM32L-Music/SOUND/GMISPOSH.ogg"
+    },
+    {
+        "Name": "music_st_briefing4",
+        "SourceFile": "Assets/Custom/Music/Skyhawk-TFTD-Super-CM32L-Music/SOUND/GMATTBAS.ogg"
+    },
+    {
+        "Name": "music_st_intro2",
+        "SourceFile": "Assets/Custom/Music/Skyhawk-UFO-Super-CM32L-Music/SOUND/GMSTORY.ogg"
+    },
+    {
+        "Name": "music_st_u_intro1",
+        "SourceFile": "Assets/Custom/Music/Skyhawk-TFTD-Super-CM32L-Music/SOUND/GMWAITLO.ogg"
+    },
+    {
+        "Name": "music_st_u_intro2",
+        "SourceFile": "Assets/Custom/Music/Skyhawk-TFTD-Super-CM32L-Music/SOUND/GMNEWINT.ogg"
+    },
+    {
+        "Name": "music_st_ufowon",
+        "SourceFile": "Assets/Custom/Music/Skyhawk-TFTD-Super-CM32L-Music/SOUND/GMDEBPOR.ogg"
+    },
+    {
+        "Name": "music_st_humanwon",
+        "SourceFile": "Assets/Custom/Music/Skyhawk-UFO-Super-CM32L-Music/SOUND/GMWIN.ogg"
+    },
+    {
+        "Name": "music_st_finish_battle",
+        "SourceFile": "Assets/Custom/Music/Skyhawk-UFO-Super-CM32L-Music/SOUND/GMMARS.ogg"
+    }
+]

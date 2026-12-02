@@ -250,5 +250,37 @@
     {
         "Name": "ufo_sfx_window_open",
         "OutputPath": "Output/sound/window_open.wav"
+    },
+    {
+        "Name": "ufo_sfx_b_normal_fire",
+        "OutputPath": "Output/sound/b_sniper_fire.mp3"
+    },
+    {
+        "Name": "ufo_sfx_b_normal_fire",
+        "OutputPath": "Output/sound/b_pistol_fire.mp3"
+    },
+    {
+        "Name": "ufo_sfx_b_laser_fire",
+        "OutputPath": "Output/sound/b_laser_sniper_fire.mp3"
+    },
+    {
+        "Name": "ufo_sfx_b_laser_fire",
+        "OutputPath": "Output/sound/b_laser_pistol_fire.mp3"
+    },
+    {
+        "Name": "ufo_sfx_b_laser_fire",
+        "OutputPath": "Output/sound/b_laser_heavy_fire.mp3"
+    },
+    {
+        "Name": "ufo_sfx_death_mutant",
+        "OutputPath": "Output/sound/u_death_stone.mp3"
+    },
+    {
+        "Name": "ufo_sfx_b_plasma_fire",
+        "OutputPath": "Output/sound/b_plasma_pistol_fire.mp3"
+    },
+    {
+        "Name": "ufo_sfx_b_plasma_fire",
+        "OutputPath": "Output/sound/b_plasma_heavy_fire.mp3"
     }
 ]

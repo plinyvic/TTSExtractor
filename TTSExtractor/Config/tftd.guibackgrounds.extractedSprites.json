@@ -1,0 +1,14 @@
+[
+    {
+        "SourceFile": "Assets/xcom2/GEOGRAPH/BACK15.SCR",
+        "Name": "TFTD-BACK15-UFO",
+        "Width": 320,
+        "Height": 200,
+        "PaletteName": "TFTD-GEOSCAPE",
+        "Opaque": true,
+        "OverlayPaletteName": "TFTD-BACKPALS",
+        "OverlayStart": 224,
+        "OverlayOffset": 0,
+        "OverlayLength": 16
+    }
+]

@@ -52,16 +52,8 @@
         "SourceFile": "Assets/tts/placeholders/back11.png"
     },
     {
-        "Name": "tts_placeholder_back_ufo01_24",
-        "SourceFile": "Assets/tts/placeholders/back_ufo01_24.png"
-    },
-    {
         "Name": "tts_placeholder_back_ufo04",
         "SourceFile": "Assets/tts/placeholders/back_ufo04.png"
-    },
-    {
-        "Name": "tts_placeholder_back_ufo05",
-        "SourceFile": "Assets/tts/placeholders/back_ufo05.png"
     },
     {
         "Name": "tts_gfx_HIT0",

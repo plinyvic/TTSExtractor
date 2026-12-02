@@ -1,0 +1,86 @@
+[
+    {
+        "Name": "music_st_u_geo1",
+        "OutputPath": "Output/sound/st_u_geo1.ogg"
+    },
+    {
+        "Name": "music_st_u_geo2",
+        "OutputPath": "Output/sound/st_u_geo2.ogg"
+    },
+    {
+        "Name": "music_st_u_geo3",
+        "OutputPath": "Output/sound/st_u_geo3.ogg"
+    },
+    {
+        "Name": "music_st_u_geo4",
+        "OutputPath": "Output/sound/st_u_geo4.ogg"
+    },
+    {
+        "Name": "music_st_u_geo5",
+        "OutputPath": "Output/sound/st_u_geo5.ogg"
+    },
+    {
+        "Name": "music_st_u_geo6",
+        "OutputPath": "Output/sound/st_u_geo6.ogg"
+    },
+    {
+        "Name": "music_st_u_battle1",
+        "OutputPath": "Output/sound/st_u_battle1.ogg"
+    },
+    {
+        "Name": "music_st_u_battle2",
+        "OutputPath": "Output/sound/st_u_battle2.ogg"
+    },
+    {
+        "Name": "music_st_u_air1",
+        "OutputPath": "Output/sound/st_u_air1.ogg"
+    },
+    {
+        "Name": "music_st_u_air2",
+        "OutputPath": "Output/sound/st_u_air2.ogg"
+    },
+    {
+        "Name": "music_st_u_air3",
+        "OutputPath": "Output/sound/st_u_air3.ogg"
+    },
+    {
+        "Name": "music_st_briefing1",
+        "OutputPath": "Output/sound/st_briefing1.ogg"
+    },
+    {
+        "Name": "music_st_briefing2",
+        "OutputPath": "Output/sound/st_briefing2.ogg"
+    },
+    {
+        "Name": "music_st_briefing3",
+        "OutputPath": "Output/sound/st_briefing3.ogg"
+    },
+    {
+        "Name": "music_st_briefing4",
+        "OutputPath": "Output/sound/st_briefing4.ogg"
+    },
+    {
+        "Name": "music_st_intro2",
+        "OutputPath": "Output/sound/st_intro2.ogg"
+    },
+    {
+        "Name": "music_st_u_intro1",
+        "OutputPath": "Output/sound/st_u_intro1.ogg"
+    },
+    {
+        "Name": "music_st_u_intro2",
+        "OutputPath": "Output/sound/st_u_intro2.ogg"
+    },
+    {
+        "Name": "music_st_ufowon",
+        "OutputPath": "Output/sound/st_ufowon.ogg"
+    },
+    {
+        "Name": "music_st_humanwon",
+        "OutputPath": "Output/sound/st_humanwon.ogg"
+    },
+    {
+        "Name": "music_st_finish_battle",
+        "OutputPath": "Output/sound/st_finish_battle.ogg"
+    }
+]

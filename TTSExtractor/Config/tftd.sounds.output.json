@@ -182,5 +182,13 @@
     {
         "Name": "tftd_sfx_new_turn",
         "OutputPath": "Output/sound/new_turn.wav"
+    },
+    {
+        "Name": "tftd_sfx_u_b_sonic_hit",
+        "OutputPath": "Output/sound/u_b_sonic_hit.mp3"
+    },
+    {
+        "Name": "tftd_sfx_u_b_sonic_hit",
+        "OutputPath": "Output/sound/u_b_gauss_hit.mp3"
     }
 ]

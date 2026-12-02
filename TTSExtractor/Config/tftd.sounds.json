@@ -250,5 +250,11 @@
         "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
         "Index": 120,
         "RawSigned8": true
+    },
+    {
+        "Name": "tftd_sfx_u_b_sonic_hit",
+        "SourceFile": "Assets/xcom2/SOUND/SAMPLE.CAT",
+        "Index": 31,
+        "RawSigned8": true
     }
 ]

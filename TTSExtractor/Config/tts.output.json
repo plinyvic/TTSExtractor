@@ -60,16 +60,8 @@
         "OutputPath": "Output/graphics_new/gui/back11.png"
     },
     {
-        "Name": "tts_placeholder_back_ufo01_24",
-        "OutputPath": "Output/graphics_new/gui/back_ufo01_24.png"
-    },
-    {
         "Name": "tts_placeholder_back_ufo04",
         "OutputPath": "Output/graphics_new/gui/back_ufo04.png"
-    },
-    {
-        "Name": "tts_placeholder_back_ufo05",
-        "OutputPath": "Output/graphics_new/gui/back_ufo05.png"
     },
     {
         "Name": "tts_gfx_HIT0",
