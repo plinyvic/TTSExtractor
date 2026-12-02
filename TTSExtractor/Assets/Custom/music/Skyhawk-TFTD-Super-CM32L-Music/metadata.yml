@@ -1,0 +1,6 @@
+name: "SkyHawk: Super-CM-32L Musics"
+version: 3.0
+description: "In-game music recorded from an emulated Super-CM-32L. You may need to set Ogg music in Audio Options"
+author: SkyHawk
+
+master: "xcom2"
