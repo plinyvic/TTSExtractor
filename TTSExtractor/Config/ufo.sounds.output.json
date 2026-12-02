@@ -282,5 +282,9 @@
     {
         "Name": "ufo_sfx_b_plasma_fire",
         "OutputPath": "Output/sound/b_plasma_heavy_fire.mp3"
+    },
+    {
+        "Name": "ufo_sfx_ground",
+        "OutputPath": "Output/sound/ground.wav"
     }
 ]

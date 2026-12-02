@@ -16,6 +16,14 @@
     <None Remove="Config\**" />
   </ItemGroup>
 
+  <!-- What a published copy needs beside the exe. Only publish copies these, so normal builds keep using the project folder.
+       The user's own game files (Assets\xcom1 and xcom2) are never included. -->
+  <ItemGroup>
+    <None Include="Config\*.json" Exclude="Config\*review*.json;Config\*.backgrounds.*.json" CopyToPublishDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
+    <None Include="Palettes\**\*.pal" CopyToPublishDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
+    <None Include="Assets\tts\**;Assets\Custom\**" CopyToPublishDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
+  </ItemGroup>
+
   <ItemGroup>
     <PackageReference Include="NAudio.Lame" Version="2.1.0" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />

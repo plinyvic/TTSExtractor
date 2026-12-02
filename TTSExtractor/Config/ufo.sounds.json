@@ -298,5 +298,10 @@
         "Name": "ufo_sfx_window_open",
         "SourceFile": "Assets/xcom1/SOUND/SAMPLE.CAT",
         "Index": 2
+    },
+    {
+        "Name": "ufo_sfx_ground",
+        "SourceFile": "Assets/xcom1/SOUND/SAMPLE2.CAT",
+        "Index": 40
     }
 ]
